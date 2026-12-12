@@ -1,0 +1,7 @@
+Przeciętne miesięczne wynagrodzenie brutto w województwach w 2024 roku według GUS. Najwięcej: mazowieckie (9488,94 zł), najmniej: warmińsko-mazurskie (7133,90 zł). Różnica to ponad 2350 zł. To średnie brutto, a nie mediana.
+
+Źródła:
+- GUS, Obwieszczenie Prezesa GUS z 19.11.2025 w sprawie przeciętnego miesięcznego wynagrodzenia brutto w gospodarce narodowej w województwach w 2024 r.: https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/obwieszczenie-w-sprawie-wysokosci-przecietnego-miesiecznego-wynagrodzenia-brutto-w-gospodarce-narodowej-w-wojewodztwach-w-2024-r-,295,11.html
+- Granice województw: Natural Earth (domena publiczna): https://www.naturalearthdata.com/
+
+Narracja: głos syntetyczny (AI). Scenariusz napisany na podstawie źródeł powyżej.

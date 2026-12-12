@@ -1,0 +1,47 @@
+{
+ "lines": [
+  {
+   "text": "Gdzie w Polsce zarabia się najmniej? Większość obstawia Podkarpacie.",
+   "wer": 0.0,
+   "heard": "gdzie w polsce zarabia się najmniej większość obstawia podkarpacie",
+   "takes": 1,
+   "seconds": 3.6,
+   "scene": 0
+  },
+  {
+   "text": "Blisko. Podkarpackie jest przedostatnie: średnio siedem tysięcy sto siedemdziesiąt sześć złotych brutto w dwa tysiące dwudziestym czwartym roku. Ostatnie jest warmińsko-mazurskie: siedem tysięcy sto trzydzieści cztery złote.",
+   "wer": 0.571,
+   "heard": "blisko podkarpackie jest przedostatnie średnio 7176 zł brutto w 2024 roku ostatnie jest warmińsko mazurskie 7134 zł",
+   "takes": 1,
+   "seconds": 11.92,
+   "scene": 1
+  },
+  {
+   "text": "Na szczycie mazowieckie: dziewięć tysięcy czterysta osiemdziesiąt dziewięć złotych. To o dwa tysiące trzysta pięćdziesiąt pięć złotych więcej niż na Warmii i Mazurach. To średnia, a nie to, co dostaje większość ludzi. Jak to wygląda u ciebie?",
+   "wer": 0.27,
+   "heard": "na szczycie mazowieckie 9489 złotych to o 2355 złotych więcej niż na warmii i mazurach to średnia a nie to co dostaje większość ludzi jak to wygląda u ciebie",
+   "takes": 1,
+   "seconds": 12.88,
+   "scene": 2
+  }
+ ],
+ "flagged": [
+  {
+   "text": "Blisko. Podkarpackie jest przedostatnie: średnio siedem tysięcy sto siedemdziesiąt sześć złotych brutto w dwa tysiące dwudziestym czwartym roku. Ostatnie jest warmińsko-mazurskie: siedem tysięcy sto trzydzieści cztery złote.",
+   "wer": 0.571,
+   "heard": "blisko podkarpackie jest przedostatnie średnio 7176 zł brutto w 2024 roku ostatnie jest warmińsko mazurskie 7134 zł",
+   "takes": 1,
+   "seconds": 11.92,
+   "scene": 1
+  },
+  {
+   "text": "Na szczycie mazowieckie: dziewięć tysięcy czterysta osiemdziesiąt dziewięć złotych. To o dwa tysiące trzysta pięćdziesiąt pięć złotych więcej niż na Warmii i Mazurach. To średnia, a nie to, co dostaje większość ludzi. Jak to wygląda u ciebie?",
+   "wer": 0.27,
+   "heard": "na szczycie mazowieckie 9489 złotych to o 2355 złotych więcej niż na warmii i mazurach to średnia a nie to co dostaje większość ludzi jak to wygląda u ciebie",
+   "takes": 1,
+   "seconds": 12.88,
+   "scene": 2
+  }
+ ],
+ "mean_wer": 0.28
+}
