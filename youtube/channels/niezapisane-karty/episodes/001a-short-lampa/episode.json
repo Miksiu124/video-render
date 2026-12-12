@@ -1,0 +1,57 @@
+{
+ "id": "001a-short-lampa",
+ "channel": "niezapisane-karty",
+ "lang": "pl",
+ "format": "short",
+ "related": "001-lukasiewicz",
+ "title": "Operacja przy świetle, którego nikt wcześniej nie widział #historia #polska",
+ "thumb_text": "Lwów, 1853",
+ "music": "dark",
+ "description": "Lwów, 31 lipca 1853. Cała historia Ignacego Łukasiewicza w pełnym filmie na kanale.",
+ "tags": [
+  "Ignacy Łukasiewicz",
+  "lampa naftowa",
+  "historia Polski",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "Ignacy Łukasiewicz, Wikipedia",
+   "url": "https://pl.wikipedia.org/wiki/Ignacy_%C5%81ukasiewicz"
+  }
+ ],
+ "scenes": [
+  {
+   "card": {
+    "kicker": "Lwów",
+    "title": "31 lipca 1853"
+   },
+   "lines": [
+    "Noc. Szpital we Lwowie. Lekarze muszą operować natychmiast.",
+    "Przy świecach chirurg widzi niewiele."
+   ]
+  },
+  {
+   "image": "File:Ignacy Łukasiewicz lamp, Lviv pharmacy.jpg",
+   "move": "in",
+   "lines": [
+    "Ale tej nocy na sali pali się lampa, jakiej świat jeszcze nie znał. Jasna, równa, na naftę.",
+    "Kilka miesięcy wcześniej nafty praktycznie nikt nie używał. Ropę uważano za śmierdzącą maź, dobrą najwyżej do smarowania wozów."
+   ]
+  },
+  {
+   "image": "File:Ignacy Lukasiewicz.jpg",
+   "fit": "contain",
+   "lines": [
+    "Lampę zrobił aptekarz Ignacy Łukasiewicz. Człowiek, który kilka lat wcześniej siedział w austriackim więzieniu.",
+    "Za co siedział i jak założył kopalnię ropy, która działa do dziś? Pełna historia jest w filmie pod tym Shortem."
+   ]
+  }
+ ],
+ "voice": {
+  "provider": "files",
+  "engine": "higgsfield text2speech_v2 elevenlabs",
+  "voice_id": "563f728c-e249-5a85-97ab-8461e8c09da6",
+  "name": "Desmond"
+ }
+}

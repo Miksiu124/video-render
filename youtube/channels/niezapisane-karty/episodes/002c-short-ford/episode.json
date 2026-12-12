@@ -1,0 +1,60 @@
+{
+ "id": "002c-short-ford",
+ "channel": "niezapisane-karty",
+ "lang": "pl",
+ "format": "short",
+ "related": "002-czochralski",
+ "title": "Henry Ford chciał go zatrudnić. Wybrał Polskę #historia #polska",
+ "thumb_text": "Frankfurt, 1924",
+ "music": "warm",
+ "description": "Metal B, koleje i powrót do Polski. Cała historia Jana Czochralskiego w pełnym filmie na kanale.",
+ "tags": [
+  "Jan Czochralski",
+  "metal B",
+  "Henry Ford",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "card": {
+    "kicker": "Frankfurt nad Menem",
+    "title": "1924"
+   },
+   "lines": [
+    "Polski chemik w Niemczech patentuje stop łożyskowy bez cyny. Nazwano go metalem B.",
+    "Licencje kupują koleje w Niemczech, a także Stany Zjednoczone, Francja i Anglia. Chemik staje się bardzo bogaty."
+   ]
+  },
+  {
+   "image": "File:Oberschöneweide AEG Kabelwerk Oberspree.jpg",
+   "fit": "cover",
+   "move": "right",
+   "lines": [
+    "Według jego biografów pracę proponuje mu nawet Henry Ford. On jednak odmawia.",
+    {
+     "t": "W 1928 roku, na zaproszenie prezydenta Mościckiego, rzuca wszystko i wraca do Polski.",
+     "s": "W tysiąc dziewięćset dwudziestym ósmym roku, na zaproszenie prezydenta Mościckiego, rzuca wszystko i wraca do Polski."
+    }
+   ]
+  },
+  {
+   "image": "File:J. Czochralski ca 1910.jpg",
+   "lines": [
+    "Ten chemik to Jan Czochralski. Czy Polska mu się odwdzięczyła?",
+    "Odpowiedź jest w pełnym filmie pod tym Shortem."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Jan Czochralski, Wikipedia",
+   "url": "https://pl.wikipedia.org/wiki/Jan_Czochralski"
+  }
+ ],
+ "voice": {
+  "provider": "files",
+  "engine": "higgsfield text2speech_v2 elevenlabs",
+  "voice_id": "563f728c-e249-5a85-97ab-8461e8c09da6",
+  "name": "Desmond"
+ }
+}

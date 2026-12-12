@@ -1,0 +1,63 @@
+{
+ "id": "001b-short-bobrka",
+ "channel": "niezapisane-karty",
+ "lang": "pl",
+ "format": "short",
+ "related": "001-lukasiewicz",
+ "title": "Kopalnia z 1854 roku, która działa do dziś #historia #polska",
+ "thumb_text": "Bóbrka, 1854",
+ "music": "dark",
+ "description": "Kopalnia ropy naftowej w Bóbrce koło Krosna. Cała historia Ignacego Łukasiewicza w pełnym filmie na kanale.",
+ "tags": [
+  "Bóbrka",
+  "kopalnia ropy",
+  "Ignacy Łukasiewicz",
+  "historia Polski",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "Ignacy Łukasiewicz, Wikipedia",
+   "url": "https://pl.wikipedia.org/wiki/Ignacy_%C5%81ukasiewicz"
+  },
+  {
+   "title": "Muzeum Przemysłu Naftowego i Gazowniczego w Bóbrce",
+   "url": "https://bobrka.pl/"
+  }
+ ],
+ "scenes": [
+  {
+   "image": "File:Bobrka Museum of Oil and Gas Industry 2018 P02 Wiktor pit.jpg",
+   "move": "up",
+   "lines": [
+    "Ta kopalnia ma ponad sto siedemdziesiąt lat. I nadal działa.",
+    "Jest na Podkarpaciu, w Bóbrce koło Krosna. Uważa się ją za najstarszą kopalnię ropy naftowej na świecie."
+   ]
+  },
+  {
+   "image": "File:Bobrka First Oil Well Obelisk 2018.jpg",
+   "move": "in",
+   "lines": [
+    {
+     "t": "Założył ją w 1854 roku aptekarz Ignacy Łukasiewicz, razem z Tytusem Trzecieskim.",
+     "s": "Założył ją w tysiąc osiemset pięćdziesiątym czwartym roku aptekarz Ignacy Łukasiewicz, razem z Tytusem Trzecieskim."
+    },
+    "Ropę wydobywano z ręcznie kopanych szybów, umocnionych drewnem."
+   ]
+  },
+  {
+   "image": "File:Ignacy Lukasiewicz.jpg",
+   "fit": "contain",
+   "lines": [
+    "Rok wcześniej ten sam człowiek zapalił pierwszą lampę naftową. A jeszcze wcześniej siedział w więzieniu jako przywódca spisku.",
+    "Cała historia jest w filmie pod tym Shortem."
+   ]
+  }
+ ],
+ "voice": {
+  "provider": "files",
+  "engine": "higgsfield text2speech_v2 elevenlabs",
+  "voice_id": "563f728c-e249-5a85-97ab-8461e8c09da6",
+  "name": "Desmond"
+ }
+}

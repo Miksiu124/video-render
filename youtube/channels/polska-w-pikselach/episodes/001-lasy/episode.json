@@ -1,0 +1,175 @@
+{
+ "id": "001-lasy",
+ "channel": "polska-w-pikselach",
+ "lang": "pl",
+ "format": "short",
+ "title": "Najbardziej zalesione województwo to NIE Podlasie #polska #mapy",
+ "thumb_text": "Gdzie jest najwięcej lasu?",
+ "music": "warm",
+ "description": "Lesistość województw w 2024 roku: jaki procent powierzchni zajmują lasy. Rekord ma lubuskie (49,5%), najmniej lasu jest w łódzkim (21,4%), średnia dla Polski to 29,6%.",
+ "tags": [
+  "lasy w Polsce",
+  "lesistość",
+  "województwa",
+  "mapa Polski",
+  "dane GUS",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "Lasy Państwowe, Raport o stanie lasów w Polsce 2024 (dane GUS, stan na 31.12.2024)",
+   "url": "https://www3.bdl.lasy.gov.pl/portal/Media/Default/Publikacje/raport_o_stanie_lasow_2024.pdf"
+  },
+  {
+   "title": "Granice województw: Natural Earth (domena publiczna)",
+   "url": "https://www.naturalearthdata.com/"
+  }
+ ],
+ "voice": {
+  "provider": "files",
+  "engine": "higgsfield text2speech_v2 elevenlabs",
+  "voice_id": "563f728c-e249-5a85-97ab-8461e8c09da6",
+  "name": "Desmond"
+ },
+ "scenes": [
+  {
+   "card": {
+    "kicker": "Lasy w Polsce",
+    "title": "Gdzie jest najwięcej lasu?"
+   },
+   "lines": [
+    "Gdzie w Polsce jest najwięcej lasu?",
+    "Większość osób strzela: Podlasie. Puszcza Białowieska."
+   ]
+  },
+  {
+   "choropleth": {
+    "title": "Lesistość województw, 2024",
+    "note": "Udział lasów w powierzchni, % · GUS",
+    "values": {
+     "lubuskie": 49.5,
+     "podkarpackie": 38.4,
+     "zachodniopomorskie": 35.9,
+     "pomorskie": 34.2,
+     "śląskie": 32.1,
+     "warmińsko-mazurskie": 31.9,
+     "podlaskie": 31.3,
+     "dolnośląskie": 30.0,
+     "małopolskie": 28.6,
+     "świętokrzyskie": 28.3,
+     "opolskie": 26.7,
+     "wielkopolskie": 25.8,
+     "kujawsko-pomorskie": 23.5,
+     "lubelskie": 23.5,
+     "mazowieckie": 23.4,
+     "łódzkie": 21.4
+    },
+    "fmt": "{:.1f}",
+    "unit": "",
+    "hl": [
+     "lubuskie",
+     "podlaskie"
+    ]
+   },
+   "lines": [
+    {
+     "t": "Pudło. Podlaskie jest dopiero siódme: las to 31,3% jego powierzchni.",
+     "s": "Pudło. Podlaskie jest dopiero siódme: las to trzydzieści jeden i trzy dziesiąte procent jego powierzchni."
+    },
+    {
+     "t": "Rekordzista to lubuskie. Las pokrywa tam prawie połowę województwa, 49,5%.",
+     "s": "Rekordzista to lubuskie. Las pokrywa tam prawie połowę województwa, czterdzieści dziewięć i pół procent."
+    }
+   ]
+  },
+  {
+   "bars": {
+    "title": "Ranking lesistości",
+    "note": "% powierzchni województwa · GUS, 31.12.2024",
+    "rows": [
+     [
+      "lubuskie",
+      49.5
+     ],
+     [
+      "podkarpackie",
+      38.4
+     ],
+     [
+      "zachodniopomorskie",
+      35.9
+     ],
+     [
+      "pomorskie",
+      34.2
+     ],
+     [
+      "śląskie",
+      32.1
+     ],
+     [
+      "warmińsko-mazurskie",
+      31.9
+     ],
+     [
+      "podlaskie",
+      31.3
+     ],
+     [
+      "dolnośląskie",
+      30.0
+     ],
+     [
+      "małopolskie",
+      28.6
+     ],
+     [
+      "świętokrzyskie",
+      28.3
+     ],
+     [
+      "opolskie",
+      26.7
+     ],
+     [
+      "wielkopolskie",
+      25.8
+     ],
+     [
+      "kujawsko-pomorskie",
+      23.5
+     ],
+     [
+      "lubelskie",
+      23.5
+     ],
+     [
+      "mazowieckie",
+      23.4
+     ],
+     [
+      "łódzkie",
+      21.4
+     ]
+    ],
+    "fmt": "{:.1f}",
+    "unit": "%",
+    "hl": [
+     "lubuskie",
+     "podlaskie",
+     "łódzkie"
+    ]
+   },
+   "lines": [
+    {
+     "t": "Drugie jest podkarpackie z 38,4%. Najmniej lasu ma łódzkie: 21,4%.",
+     "s": "Drugie jest podkarpackie, trzydzieści osiem i cztery dziesiąte procent. Najmniej lasu ma łódzkie: dwadzieścia jeden i cztery dziesiąte procent."
+    },
+    {
+     "t": "Średnia dla Polski to 29,6%. Twoje województwo jest powyżej czy poniżej?",
+     "s": "Średnia dla Polski to dwadzieścia dziewięć i sześć dziesiątych procent. Twoje województwo jest powyżej czy poniżej?"
+    }
+   ]
+  }
+ ]
+}

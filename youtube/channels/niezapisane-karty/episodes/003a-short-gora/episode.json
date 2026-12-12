@@ -1,0 +1,67 @@
+{
+ "id": "003a-short-gora",
+ "channel": "niezapisane-karty",
+ "lang": "pl",
+ "format": "short",
+ "related": "003-strzelecki",
+ "title": "Dlaczego najwyższa góra Australii ma polską nazwę? #historia #polska",
+ "thumb_text": "Góra Kościuszki",
+ "music": "warm",
+ "description": "Najwyższa góra Australii nazywa się Kościuszko. Nazwał ją tak w 1840 roku Paweł Edmund Strzelecki. Cała historia w pełnym filmie na kanale.",
+ "tags": [
+  "Paweł Edmund Strzelecki",
+  "Góra Kościuszki",
+  "Mount Kosciuszko",
+  "Australia",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "Paweł Edmund Strzelecki, Wikipedia",
+   "url": "https://pl.wikipedia.org/wiki/Pawe%C5%82_Edmund_Strzelecki"
+  },
+  {
+   "title": "Mount Kosciuszko, Wikipedia (EN)",
+   "url": "https://en.wikipedia.org/wiki/Mount_Kosciuszko"
+  }
+ ],
+ "voice": {
+  "provider": "chatterbox",
+  "ref": "../voices/desmond-ref.wav",
+  "cfg_weight": 0.5,
+  "name": "Desmond (klon Chatterbox)"
+ },
+ "scenes": [
+  {
+   "card": {
+    "kicker": "Australia",
+    "title": "Góra Kościuszki"
+   },
+   "lines": [
+    "Najwyższa góra Australii nazywa się Kościuszko.",
+    "Skąd na drugim końcu świata polskie nazwisko?"
+   ]
+  },
+  {
+   "image": "File:Kosciuszko Townsend.jpg",
+   "fit": "cover",
+   "move": "in",
+   "lines": [
+    {
+     "t": "W 1840 roku na szczyt wchodzi Paweł Edmund Strzelecki, samouk z Wielkopolski.",
+     "s": "W tysiąc osiemset czterdziestym roku na szczyt wchodzi Paweł Edmund Strzelecki, samouk z Wielkopolski."
+    },
+    "Łagodny kształt góry przypomina mu krakowski kopiec Kościuszki. I tak nadaje jej nazwę."
+   ]
+  },
+  {
+   "image": "File:Paweł Edmund Strzelecki 1.jpg",
+   "fit": "contain",
+   "lines": [
+    "Kilka lat później ten sam człowiek ratuje od głodu tysiące irlandzkich dzieci.",
+    "Jak to się stało? Cała historia jest w filmie pod tym Shortem."
+   ]
+  }
+ ],
+ "rev": 2
+}

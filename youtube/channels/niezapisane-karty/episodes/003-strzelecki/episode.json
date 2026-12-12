@@ -1,0 +1,385 @@
+{
+ "id": "003-strzelecki",
+ "channel": "niezapisane-karty",
+ "lang": "pl",
+ "format": "long",
+ "title": "Dlaczego najwyższa góra Australii nazywa się Kościuszko? Historia Pawła Strzeleckiego",
+ "thumb_text": "Polak, który nazwał górę",
+ "music": "warm",
+ "description": "Najwyższa góra kontynentalnej Australii nosi imię Tadeusza Kościuszki. Nazwał ją tak w 1840 roku Paweł Edmund Strzelecki, samouk z Wielkopolski, który okrążył świat za własne pieniądze, opisał Australię, a w czasie Wielkiego Głodu karmił ponad 200 tysięcy irlandzkich dzieci. Wyjaśniamy też mit o zamienionych szczytach.",
+ "tags": [
+  "Paweł Edmund Strzelecki",
+  "Góra Kościuszki",
+  "Mount Kosciuszko",
+  "Australia",
+  "historia Polski",
+  "Tadeusz Kościuszko",
+  "polscy podróżnicy",
+  "Wielki Głód w Irlandii",
+  "XIX wiek",
+  "odkrywcy"
+ ],
+ "sources": [
+  {
+   "title": "Paweł Edmund Strzelecki, Wikipedia (z przypisami)",
+   "url": "https://pl.wikipedia.org/wiki/Pawe%C5%82_Edmund_Strzelecki"
+  },
+  {
+   "title": "Mount Kosciuszko: Etymology and charting, Wikipedia (EN, z przypisami)",
+   "url": "https://en.wikipedia.org/wiki/Mount_Kosciuszko"
+  }
+ ],
+ "voice": {
+  "provider": "chatterbox",
+  "ref": "../voices/desmond-ref.wav",
+  "cfg_weight": 0.5,
+  "name": "Desmond (klon Chatterbox)"
+ },
+ "scenes": [
+  {
+   "card": {
+    "kicker": "Góry Śnieżne, Australia",
+    "title": "12 marca 1840"
+   },
+   "chapter": "Dwa szczyty",
+   "lines": [
+    "Po trawiastym grzbiecie wspina się kilku ludzi. Dwóch Europejczyków i dwóch aborygeńskich przewodników, Charley Tarra i Jackey.",
+    "Wchodzą na szczyt, który uważają za najwyższy na kontynencie. Jeden z nich rozstawia przyrządy i mierzy wysokość."
+   ]
+  },
+  {
+   "image": "File:Guerard Mount Townsend 1863.jpg",
+   "move": "in",
+   "lines": [
+    "I wtedy coś się nie zgadza. Sąsiedni wierzchołek, kilkaset metrów dalej, jest odrobinę wyższy.",
+    "Robi się późno. Jego towarzysz, James Macarthur, wraca do obozu. Badacz idzie dalej sam."
+   ]
+  },
+  {
+   "image": "File:Kosciuszko Townsend.jpg",
+   "move": "right",
+   "lines": [
+    "Staje na prawdziwym dachu Australii i nadaje mu nazwę, którą zna dziś każdy Australijczyk.",
+    "Niewielu jednak wie, kim był człowiek, którego imię nosi ta góra. I kim był ten, który ją tak nazwał."
+   ]
+  },
+  {
+   "image": "File:Paweł Edmund Strzelecki 1.jpg",
+   "fit": "contain",
+   "thumb": true,
+   "lines": [
+    "Nazywał się Paweł Edmund Strzelecki. Był samoukiem z Wielkopolski, bez dyplomu, za to z ogromnym uporem.",
+    "Obszedł świat za własne pieniądze, opisał Australię lepiej niż ktokolwiek przed nim, a potem ratował od głodu irlandzkie dzieci."
+   ]
+  },
+  {
+   "map": {
+    "title": "Skąd przyszedł",
+    "bbox": [
+     15.0,
+     49.4,
+     21.6,
+     53.4
+    ],
+    "points": [
+     {
+      "name": "Głuszyna (Poznań)",
+      "lonlat": [
+       16.93,
+       52.35
+      ],
+      "hl": true
+     },
+     {
+      "name": "Kraków",
+      "lonlat": [
+       19.94,
+       50.06
+      ],
+      "label": "left"
+     }
+    ]
+   },
+   "chapter": "Syn powstańca",
+   "lines": [
+    {
+     "t": "Urodził się 20 lipca 1797 roku w Głuszynie, dziś to część Poznania.",
+     "s": "Urodził się dwudziestego lipca tysiąc siedemset dziewięćdziesiątego siódmego roku w Głuszynie, dziś to część Poznania."
+    },
+    "Rodzina była szlachecka, ale zubożała. Ojciec walczył w powstaniu kościuszkowskim.",
+    "Imię Kościuszki słyszał więc w domu od dziecka. Ta nazwa wróci w tej historii na drugim końcu świata."
+   ]
+  },
+  {
+   "image": "File:Aleksander Płonczyński - Widok z Wawelu na kopiec Kościuszki 1848.jpg",
+   "move": "in",
+   "lines": [
+    "Jako nastolatek mieszka kilka lat w Krakowie. Kilka lat później krakowianie sypią tam wielki kopiec na cześć Kościuszki.",
+    "Strzelecki najpewniej wraca go zobaczyć. Zapamięta jego kształt na całe życie."
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Wielkopolska",
+    "title": "Adyna"
+   },
+   "lines": [
+    "Służy krótko w pruskiej kawalerii, ale po roku rezygnuje.",
+    "Zakochuje się w Aleksandrze Turno, którą nazywa Adyną. Jej ojciec odmawia mu ręki córki.",
+    "Strzelecki pisze do niej listy jeszcze przez wiele lat. Z tego, co wiadomo, żadne z nich nigdy nie wzięło ślubu."
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Majątek Sapiehów",
+    "title": "Spadek księcia"
+   },
+   "lines": [
+    "Pracę znajduje u księcia Franciszka Sapiehy. Zarządza jego wielkim majątkiem pod Mohylewem i według relacji robi to znakomicie.",
+    {
+     "t": "Sapieha umiera w 1829 roku i zostawia mu w spadku dużą sumę.",
+     "s": "Sapieha umiera w tysiąc osiemset dwudziestym dziewiątym roku i zostawia mu w spadku dużą sumę."
+    },
+    "Strzelecki ma teraz to, czego potrzebował: pieniądze na podróże. Jeszcze w tym samym roku wyjeżdża z Polski. Już nigdy do niej nie wróci."
+   ]
+  },
+  {
+   "map": {
+    "title": "Dookoła świata, 1834–1843",
+    "bbox": [
+     -165.0,
+     -48.0,
+     175.0,
+     62.0
+    ],
+    "highlight": [],
+    "rivers": false,
+    "points": [
+     {
+      "name": "Liverpool",
+      "lonlat": [
+       -2.98,
+       53.41
+      ]
+     },
+     {
+      "name": "Kanada",
+      "lonlat": [
+       -79.4,
+       43.7
+      ],
+      "label": "left"
+     },
+     {
+      "name": "Chile",
+      "lonlat": [
+       -70.6,
+       -33.4
+      ],
+      "label": "left"
+     },
+     {
+      "name": "Hawaje",
+      "lonlat": [
+       -157.8,
+       21.3
+      ]
+     },
+     {
+      "name": "Sydney",
+      "lonlat": [
+       151.2,
+       -33.9
+      ],
+      "hl": true,
+      "label": "left"
+     }
+    ]
+   },
+   "chapter": "Dookoła świata",
+   "lines": [
+    {
+     "t": "W 1834 roku wypływa z Liverpoolu w podróż, która potrwa dziewięć lat. Wszystko opłaca sam.",
+     "s": "W tysiąc osiemset trzydziestym czwartym roku wypływa z Liverpoolu w podróż, która potrwa dziewięć lat. Wszystko opłaca sam."
+    },
+    "Bada skały i złoża w Ameryce Północnej, wulkany w Andach, potem odwiedza Hawaje i wyspy Polinezji.",
+    {
+     "t": "W 1839 roku dociera do Sydney. Ma czterdzieści dwa lata, młotek geologa i kolekcję przyrządów pomiarowych.",
+     "s": "W tysiąc osiemset trzydziestym dziewiątym roku dociera do Sydney. Ma czterdzieści dwa lata, młotek geologa i kolekcję przyrządów pomiarowych."
+    }
+   ]
+  },
+  {
+   "map": {
+    "title": "Australia, 1840",
+    "bbox": [
+     140.0,
+     -44.0,
+     154.5,
+     -28.0
+    ],
+    "highlight": [
+     "Australia"
+    ],
+    "points": [
+     {
+      "name": "Sydney",
+      "lonlat": [
+       151.2,
+       -33.87
+      ]
+     },
+     {
+      "name": "Góra Kościuszki",
+      "lonlat": [
+       148.26,
+       -36.46
+      ],
+      "hl": true,
+      "label": "left"
+     },
+     {
+      "name": "Gippsland",
+      "lonlat": [
+       147.0,
+       -38.0
+      ],
+      "label": "left"
+     },
+     {
+      "name": "Hobart",
+      "lonlat": [
+       147.33,
+       -42.88
+      ]
+     }
+    ]
+   },
+   "chapter": "Góra Kościuszki",
+   "lines": [
+    "Wyrusza na południe z Jamesem Macarthurem, który szuka nowych pastwisk dla bydła. Strzelecki chce zmierzyć i opisać góry.",
+    "Drogę przez góry wskazują im aborygeńscy przewodnicy, Charley Tarra i Jackey."
+   ]
+  },
+  {
+   "image": "File:Mount Kosciuszko Summit 360 panorama.jpg",
+   "move": "left",
+   "lines": [
+    "Kiedy staje na najwyższym szczycie, przypomina mu się krakowski kopiec. Ten sam łagodny, zaokrąglony kształt.",
+    "Nazywa więc górę imieniem Kościuszki. Bohatera powstania, w którym walczył jego ojciec.",
+    {
+     "t": "Szczyt ma 2228 metrów. Do dziś to najwyższa góra kontynentalnej Australii.",
+     "s": "Szczyt ma dwa tysiące dwieście dwadzieścia osiem metrów. Do dziś to najwyższa góra kontynentalnej Australii."
+    }
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Mit",
+    "title": "Zamienione szczyty?"
+   },
+   "lines": [
+    "Potem zaczyna się zamieszanie. W jednym z wydań map kolonii Wiktoria nazwę Kościuszki przypisano złemu wierzchołkowi, temu niższemu.",
+    {
+     "t": "W 1885 roku austriacki badacz z taką mapą wchodzi na niższy szczyt i ogłasza, że zdobył najwyższy.",
+     "s": "W tysiąc osiemset osiemdziesiątym piątym roku austriacki badacz z taką mapą wchodzi na niższy szczyt i ogłasza, że zdobył najwyższy."
+    },
+    "Tak powstała legenda, że nazwy dwóch gór zamieniono. Ale z notatek Strzeleckiego wynika, że Góra Kościuszki zawsze była tą wyższą."
+   ]
+  },
+  {
+   "image": "File:Eugene von Guerard, Mount Kosciusko, seen from the Victorian Border (1866).jpg",
+   "move": "in",
+   "lines": [
+    "Przez ponad sto pięćdziesiąt lat Australijczycy pisali tę nazwę po swojemu: Kosciusko, bez litery zet.",
+    {
+     "t": "Dopiero w 1997 roku urząd nazw geograficznych Nowej Południowej Walii przyjął oficjalnie polską pisownię: Kościuszko, przez zet.",
+     "s": "Dopiero w tysiąc dziewięćset dziewięćdziesiątym siódmym roku urząd nazw geograficznych Nowej Południowej Walii przyjął oficjalnie polską pisownię: Kościuszko, przez zet."
+    }
+   ]
+  },
+  {
+   "image": "File:Photographic portrait of Paweł Edmund Strzelecki, ca 1845 (defects reduced).jpg",
+   "fit": "contain",
+   "chapter": "Książka i medal",
+   "lines": [
+    "Ta sama wyprawa zaprowadziła go dalej na południe, do krainy, którą nazwał Gippsland, na cześć gubernatora George'a Gippsa.",
+    "Przez kolejne lata mierzy i opisuje Nową Południową Walię i Tasmanię. Robi pierwszą tak dokładną mapę geologiczną tych ziem.",
+    {
+     "t": "W 1845 roku w Londynie wydaje wielką księgę o Australii. Rok później dostaje za nią złoty medal Królewskiego Towarzystwa Geograficznego.",
+     "s": "W tysiąc osiemset czterdziestym piątym roku w Londynie wydaje wielką księgę o Australii. Rok później dostaje za nią złoty medal Królewskiego Towarzystwa Geograficznego."
+    }
+   ]
+  },
+  {
+   "image": "File:Skibbereen by James Mahony, 1847.JPG",
+   "fit": "contain",
+   "chapter": "Głód w Irlandii",
+   "lines": [
+    {
+     "t": "Rok 1847. W Irlandii trwa Wielki Głód. Ludzie umierają w swoich domach i na drogach.",
+     "s": "Rok tysiąc osiemset czterdziesty siódmy. W Irlandii trwa Wielki Głód. Ludzie umierają w swoich domach i na drogach."
+    },
+    "Brytyjskie stowarzyszenie pomocy zbiera pieniądze, także od królowej Wiktorii. Kogoś trzeba jednak wysłać na miejsce.",
+    "Wybierają Strzeleckiego. Polak i katolik ma większą szansę zdobyć zaufanie Irlandczyków niż angielski urzędnik."
+   ]
+  },
+  {
+   "image": "File:Sir Paweł Edmund Strzelecki (Memorial Plaque Clerys Department Store)-113492.jpg",
+   "move": "in",
+   "lines": [
+    "Jeździ po najbiedniejszych hrabstwach: Mayo, Sligo, Donegal. I wpada na prosty pomysł: karmić dzieci w szkołach.",
+    "Przekonuje do tego zarówno księży katolickich, jak i protestanckich. Dzieci dostają jedzenie bez względu na wyznanie.",
+    {
+     "t": "W szczycie, w połowie 1848 roku, program obejmuje ponad dwieście tysięcy dzieci.",
+     "s": "W szczycie, w połowie tysiąc osiemset czterdziestego ósmego roku, program obejmuje ponad dwieście tysięcy dzieci."
+    }
+   ]
+  },
+  {
+   "image": "File:Kensal Green Cemetery 12.jpg",
+   "move": "right",
+   "chapter": "Powrót",
+   "lines": [
+    {
+     "t": "Strzelecki umiera w Londynie 6 października 1873 roku. Zostaje pochowany na cmentarzu Kensal Green.",
+     "s": "Strzelecki umiera w Londynie szóstego października tysiąc osiemset siedemdziesiątego trzeciego roku. Zostaje pochowany na cmentarzu Kensal Green."
+    },
+    {
+     "t": "W 1940 roku niemiecka bomba niszczy jego grób. Przyjaciele Polski z Wielkiej Brytanii, Irlandii i Australii zbierają się, żeby go odnowić.",
+     "s": "W tysiąc dziewięćset czterdziestym roku niemiecka bomba niszczy jego grób. Przyjaciele Polski z Wielkiej Brytanii, Irlandii i Australii zbierają się, żeby go odnowić."
+    }
+   ]
+  },
+  {
+   "image": "File:Gluszyna Poznan, Pawel Edmund Strzelecki monument.JPG",
+   "move": "in",
+   "lines": [
+    {
+     "t": "W 1997 roku, dwieście lat po jego urodzeniu, prochy Strzeleckiego wracają do Poznania. Spoczywają w Krypcie Zasłużonych Wielkopolan.",
+     "s": "W tysiąc dziewięćset dziewięćdziesiątym siódmym roku, dwieście lat po jego urodzeniu, prochy Strzeleckiego wracają do Poznania. Spoczywają w Krypcie Zasłużonych Wielkopolan."
+    },
+    "Ten, który wyjechał z Polski i nigdy nie wrócił, wrócił w końcu do domu."
+   ]
+  },
+  {
+   "image": "File:Statue of Sir Paul Strzelecki, Jindabyne, NSW.jpg",
+   "move": "left",
+   "lines": [
+    "W Australii jego nazwisko nosi ponad dwadzieścia miejsc: pasmo górskie, pustynia, rzeka, szczyty.",
+    "A najwyższa góra kontynentu wciąż przypomina o bohaterze, o którym Strzelecki słyszał w domu od dziecka."
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Niezapisane Karty",
+    "title": "Dziękujemy za obejrzenie",
+    "sub": "Źródła i autorzy zdjęć są w opisie filmu"
+   },
+   "hold": 3,
+   "lines": [
+    "Jaką polską nazwę na mapie świata znasz? Napisz w komentarzu, może to będzie nasz kolejny odcinek."
+   ]
+  }
+ ]
+}

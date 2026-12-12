@@ -1,0 +1,326 @@
+{
+ "id": "002-czochralski",
+ "channel": "niezapisane-karty",
+ "lang": "pl",
+ "format": "long",
+ "title": "Polak, bez którego nie byłoby twojego telefonu. Historia Jana Czochralskiego",
+ "thumb_text": "Wymazany z historii",
+ "music": "warm",
+ "description": "W każdym telefonie i komputerze są kryształy krzemu wyhodowane metodą Jana Czochralskiego. Opowiadamy, jak syn stolarza z Kcyni zrobił karierę w Niemczech, wrócił do Polski, prowadził podwójną grę w czasie okupacji, został wyrzucony z politechniki i czekał na rehabilitację do 2011 roku.",
+ "tags": [
+  "Jan Czochralski",
+  "metoda Czochralskiego",
+  "historia Polski",
+  "krzem",
+  "polscy wynalazcy",
+  "Kcynia",
+  "Politechnika Warszawska",
+  "historia nauki",
+  "XX wiek",
+  "półprzewodniki"
+ ],
+ "sources": [
+  {
+   "title": "Jan Czochralski, Wikipedia (z przypisami)",
+   "url": "https://pl.wikipedia.org/wiki/Jan_Czochralski"
+  },
+  {
+   "title": "P. Tomaszewski, Jan Czochralski – wybitny metaloznawca, Foton 73 (2), 2001",
+   "url": "https://foton.if.uj.edu.pl/"
+  },
+  {
+   "title": "A. Rybak, Jan Czochralski oczyszczony z zarzutu kolaboracji, Rzeczpospolita, 16 lipca 2011",
+   "url": "https://www.rp.pl/"
+  },
+  {
+   "title": "Oficjalna strona poświęcona Janowi Czochralskiemu",
+   "url": "https://janczochralski.com/"
+  }
+ ],
+ "voice": {
+  "provider": "files",
+  "engine": "higgsfield text2speech_v2 elevenlabs",
+  "voice_id": "563f728c-e249-5a85-97ab-8461e8c09da6",
+  "name": "Desmond"
+ },
+ "scenes": [
+  {
+   "card": {
+    "kicker": "Dziś",
+    "title": "Kryształ w twojej kieszeni"
+   },
+   "chapter": "Kryształ w kieszeni",
+   "lines": [
+    "Weź do ręki telefon. Albo spójrz na laptopa, na którym to oglądasz.",
+    "W środku są układy scalone. Miliardy tranzystorów zapisanych na cieniutkich plasterkach krzemu.",
+    "Prawie każdy taki plasterek wycięto z jednego, ogromnego kryształu. A ten kryształ wyhodowano metodą, którą wymyślił Polak."
+   ]
+  },
+  {
+   "image": "File:Silicon wafer close view.jpg",
+   "move": "in",
+   "lines": [
+    "Metoda nosi jego nazwisko. Inżynierowie na całym świecie wymawiają je z trudem, ale wymawiają codziennie.",
+    "Przez dziesięciolecia w jego własnym kraju prawie nikt go jednak nie wspominał. Uczelnia, na której był profesorem, wykreśliła go ze swojej historii."
+   ]
+  },
+  {
+   "image": "File:Silicon grown by Czochralski process 1956.jpg",
+   "fit": "contain",
+   "lines": [
+    {
+     "t": "Tak wyglądało to w 1956 roku. Z roztopionego krzemu powoli wyciąga się kryształ, który rośnie jak sopel, tylko do góry.",
+     "s": "Tak wyglądało to w tysiąc dziewięćset pięćdziesiątym szóstym roku. Z roztopionego krzemu powoli wyciąga się kryształ, który rośnie jak sopel, tylko do góry."
+    },
+    "Dziś takie kryształy mają metr długości i ważą kilkaset kilogramów. Zasada pozostała ta sama."
+   ]
+  },
+  {
+   "image": "File:J. Czochralski ca 1910.jpg",
+   "fit": "contain",
+   "thumb": true,
+   "lines": [
+    "Wymyślił ją syn stolarza z małego miasteczka, bez świadectwa, które otwierało drogę na studia, i bez doktoratu.",
+    "Nazywał się Jan Czochralski. To historia o tym, jak można zmienić świat, a potem zostać przez własny kraj zapomnianym."
+   ]
+  },
+  {
+   "map": {
+    "title": "Wielkopolska Czochralskiego",
+    "bbox": [
+     16.4,
+     51.5,
+     18.6,
+     53.4
+    ],
+    "points": [
+     {
+      "name": "Kcynia",
+      "lonlat": [
+       17.49,
+       53.0
+      ],
+      "hl": true
+     },
+     {
+      "name": "Bydgoszcz",
+      "lonlat": [
+       18.0,
+       53.12
+      ]
+     },
+     {
+      "name": "Poznań",
+      "lonlat": [
+       16.93,
+       52.41
+      ],
+      "label": "left"
+     },
+     {
+      "name": "Krotoszyn",
+      "lonlat": [
+       17.43,
+       51.7
+      ]
+     }
+    ],
+    "note": "Granice współczesne, dla orientacji"
+   },
+   "chapter": "Syn stolarza z Kcyni",
+   "lines": [
+    {
+     "t": "Urodził się 23 października 1885 roku w Kcyni na Pałukach. Ta część Polski była wtedy pod zaborem pruskim.",
+     "s": "Urodził się dwudziestego trzeciego października tysiąc osiemset osiemdziesiątego piątego roku w Kcyni na Pałukach. Ta część Polski była wtedy pod zaborem pruskim."
+    },
+    "Był ósmym z dziesięciorga dzieci stolarza Franciszka Czochralskiego. Ojciec chciał, żeby syn został nauczycielem."
+   ]
+  },
+  {
+   "image": "File:Kcynia, dom, 1836, 1884.jpg",
+   "move": "left",
+   "lines": [
+    "Jan skończył więc seminarium nauczycielskie w Kcyni. Ale oceny na świadectwie uznał za krzywdzące.",
+    "Według rodzinnej opowieści podarł je, gdy był już pewien, że nic mu za to nie grozi. I zapowiedział, że wróci do domu dopiero wtedy, gdy będzie sławny.",
+    "Bez świadectwa droga do kariery nauczyciela była zamknięta. Pociągała go zresztą chemia. Zaczął pracować w aptece w Krotoszynie i robił tam własne doświadczenia."
+   ]
+  },
+  {
+   "image": "File:Oberschöneweide AEG Kabelwerk Oberspree.jpg",
+   "move": "right",
+   "chapter": "Berlin",
+   "lines": [
+    {
+     "t": "W 1904 roku, jako dziewiętnastolatek, wyjeżdża do Berlina.",
+     "s": "W tysiąc dziewięćset czwartym roku, jako dziewiętnastolatek, wyjeżdża do Berlina."
+    },
+    "Pracuje w aptece, potem w laboratorium fabryki kabli koncernu AEG. Bada czystość rud, olejów i metali.",
+    "Jako wolny słuchacz chodzi na wykłady z chemii na politechnice w Charlottenburgu. Tam poznaje też przyszłą żonę, pianistkę Marguerite Haase.",
+    "Szybko awansuje. W AEG zostaje kierownikiem laboratorium badającego stal i żelazo."
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Berlin, 1916",
+    "title": "Pióro w tyglu"
+   },
+   "chapter": "Pióro w tyglu",
+   "lines": [
+    {
+     "t": "Rok 1916. Czochralski bada, jak szybko krystalizują metale.",
+     "s": "Rok tysiąc dziewięćset szesnasty. Czochralski bada, jak szybko krystalizują metale."
+    },
+    "Jest anegdota, powtarzana do dziś, choć nikt jej nie nagrał. Zamyślony naukowiec pisze notatki i zamiast do kałamarza zanurza pióro w tyglu z roztopioną cyną.",
+    "Wyciąga je, a za stalówką ciągnie się cieniutka nitka metalu. Okazuje się, że ta nitka to jeden, nieprzerwany kryształ."
+   ]
+  },
+  {
+   "image": "File:Czochralski method used crucible 1.jpg",
+   "fit": "contain",
+   "lines": [
+    "Czy było tak naprawdę, czy to legenda, pewne jest jedno. Czochralski opisał metodę: z roztopionego metalu powoli wyciąga się zarodek, a za nim rośnie pojedynczy kryształ.",
+    "Wtedy służyła do mierzenia, jak szybko krystalizuje metal. Nikt nie przypuszczał, że kilkadziesiąt lat później stanie się podstawą całej elektroniki."
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Frankfurt nad Menem, 1924",
+    "title": "Metal B"
+   },
+   "chapter": "Bogaty i sławny",
+   "lines": [
+    {
+     "t": "W 1917 roku przenosi się do Frankfurtu nad Menem i kieruje tam laboratorium metaloznawczym.",
+     "s": "W tysiąc dziewięćset siedemnastym roku przenosi się do Frankfurtu nad Menem i kieruje tam laboratorium metaloznawczym."
+    },
+    "Opracowuje stop łożyskowy bez cyny, później nazwany metalem B. Kolej dostaje tańsze i trwalsze łożyska, a pociągi mogą jeździć szybciej.",
+    "Patent kupują koleje niemieckie, a licencje także Stany Zjednoczone, Francja, Anglia czy Związek Radziecki. Czochralski staje się bardzo bogatym człowiekiem.",
+    "Zostaje przewodniczącym Niemieckiego Towarzystwa Metaloznawczego. Pracę w swoim laboratorium proponuje mu podobno sam Henry Ford."
+   ]
+  },
+  {
+   "image": "File:Mościcki portret.jpg",
+   "fit": "contain",
+   "chapter": "Powrót",
+   "lines": [
+    "Czochralski odmawia. Bo ma inny plan.",
+    {
+     "t": "W 1928 roku, na osobiste zaproszenie prezydenta Ignacego Mościckiego, który sam był chemikiem, wraca do Polski.",
+     "s": "W tysiąc dziewięćset dwudziestym ósmym roku, na osobiste zaproszenie prezydenta Ignacego Mościckiego, który sam był chemikiem, wraca do Polski."
+    },
+    "Rezygnuje ze wszystkich funkcji w Niemczech. Część historyków uważa, że współpracował z polskim wywiadem wojskowym i że w Niemczech groziło mu zdemaskowanie. Pewności nie ma."
+   ]
+  },
+  {
+   "image": "File:Gmach Główny Politechniki Warszawskiej, 2019.jpg",
+   "move": "up",
+   "lines": [
+    "Politechnika Warszawska nadaje mu doktorat honoris causa, a potem tytuł profesora. Specjalnie dla niego powstaje katedra metalurgii, pracująca głównie dla wojska.",
+    "Czochralski kupuje willę w Warszawie, prowadzi salon literacki, pisze wiersze, funduje stypendia, wspiera odbudowę dworku Chopina w Żelazowej Woli i wykopaliska w Biskupinie.",
+    "Ale nie wszyscy go lubią. Profesor Witold Broniewski oskarża go, że z ducha jest raczej Niemcem niż Polakiem. Sprawa trafia do sądu. Czochralski wygrywa procesy o zniesławienie. Części środowiska to zwycięstwo nie przekonało."
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Warszawa, 1939–1944",
+    "title": "Podwójna gra"
+   },
+   "chapter": "Okupacja",
+   "lines": [
+    "Wybucha wojna. Pod koniec roku Czochralski za zgodą Niemców otwiera w budynkach politechniki zakład badania materiałów. Robi to za wiedzą konspiracyjnych władz uczelni, żeby chronić ludzi i sprzęt.",
+    "Zakład pracuje także dla Niemców. Ale zatrudnia żołnierzy Armii Krajowej, odlewa części dla podziemia, a sam profesor przekazuje meldunki wywiadowi AK.",
+    {
+     "t": "Dzięki znajomościom wyciąga z rąk gestapo od trzydziestu do pięćdziesięciu osób.",
+     "s": "Dzięki znajomościom wyciąga z rąk gestapo od trzydziestu do pięćdziesięciu osób."
+    },
+    "Dla sąsiadów widać było co innego. Polski profesor, który spotyka się z Niemcami."
+   ]
+  },
+  {
+   "image": "File:Gmach Główny Politechniki Warszawskiej po wyzwoleniu.jpg",
+   "move": "in",
+   "chapter": "Wykluczony",
+   "lines": [
+    {
+     "t": "Wiosną 1945 roku zostaje aresztowany pod zarzutem współpracy z okupantem. Spędza kilka miesięcy w więzieniu w Piotrkowie Trybunalskim.",
+     "s": "Wiosną tysiąc dziewięćset czterdziestego piątego roku zostaje aresztowany pod zarzutem współpracy z okupantem. Spędza kilka miesięcy w więzieniu w Piotrkowie Trybunalskim."
+    },
+    {
+     "t": "13 sierpnia sąd w Łodzi go uniewinnia.",
+     "s": "Trzynastego sierpnia sąd w Łodzi go uniewinnia."
+    },
+    {
+     "t": "Mimo to w grudniu 1945 roku senat Politechniki Warszawskiej odmawia przyjęcia go z powrotem do pracy. O współpracy z AK nie może powiedzieć głośno, bo w nowej Polsce to także było niebezpieczne.",
+     "s": "Mimo to w grudniu tysiąc dziewięćset czterdziestego piątego roku senat Politechniki Warszawskiej odmawia przyjęcia go z powrotem do pracy. O współpracy z AK nie może powiedzieć głośno, bo w nowej Polsce to także było niebezpieczne."
+    }
+   ]
+  },
+  {
+   "image": "File:Rehabilitation and promotion of Professor Jan Czochralski. Kcynia - panoramio.jpg",
+   "move": "left",
+   "lines": [
+    "Wraca do Kcyni. Ten, który zmienił metalurgię, zakłada małą firmę chemiczną. Produkuje kosmetyki, pastę do butów i proszek na katar.",
+    {
+     "t": "W kwietniu 1953 roku funkcjonariusze Urzędu Bezpieczeństwa przeszukują jego dom. Wkrótce potem Czochralski umiera na zawał serca w szpitalu w Poznaniu.",
+     "s": "W kwietniu tysiąc dziewięćset pięćdziesiątego trzeciego roku funkcjonariusze Urzędu Bezpieczeństwa przeszukują jego dom. Wkrótce potem Czochralski umiera na zawał serca w szpitalu w Poznaniu."
+    },
+    {
+     "t": "Zostaje pochowany w rodzinnej Kcyni. Tabliczka z nazwiskiem pojawi się na grobie dopiero w 1998 roku.",
+     "s": "Zostaje pochowany w rodzinnej Kcyni. Tabliczka z nazwiskiem pojawi się na grobie dopiero w tysiąc dziewięćset dziewięćdziesiątym ósmym roku."
+    }
+   ]
+  },
+  {
+   "image": "File:Silicon ingot National Museum of Scotland 19.JPG",
+   "fit": "contain",
+   "chapter": "Kryształ, który zmienił świat",
+   "lines": [
+    {
+     "t": "Rok po jego śmierci, w kwietniu 1954 roku, zespół Gordona Teala w Texas Instruments buduje pierwszy tranzystor z kryształu krzemu, wyhodowanego metodą Czochralskiego.",
+     "s": "Rok po jego śmierci, w kwietniu tysiąc dziewięćset pięćdziesiątego czwartego roku, zespół Gordona Teala w Texas Instruments buduje pierwszy tranzystor z kryształu krzemu, wyhodowanego metodą Czochralskiego."
+    },
+    "Od tej chwili produkcja takiego krzemu rośnie lawinowo. Komputery, telefony, satelity. Wszystko stoi na kryształach wyciąganych z tygla, tak jak nitka metalu za stalówką pióra."
+   ]
+  },
+  {
+   "image": "File:Jan-Czochalski-Plaque in Berlin.JPG",
+   "move": "in",
+   "lines": [
+    {
+     "t": "A w Polsce? Pierwsza próba rehabilitacji na politechnice w 1984 roku kończy się awanturą. Druga, w 1993, niczego nie zmienia.",
+     "s": "A w Polsce? Pierwsza próba rehabilitacji na politechnice w tysiąc dziewięćset osiemdziesiątym czwartym roku kończy się awanturą. Druga, w tysiąc dziewięćset dziewięćdziesiątym trzecim, niczego nie zmienia."
+    },
+    {
+     "t": "Dopiero w maju 2011 roku w Archiwum Akt Nowych badacze znajdują meldunek z czerwca 1944. Napisano na nim: przesyłam informację od profesora Czochralskiego. Adresatem był wywiad Armii Krajowej.",
+     "s": "Dopiero w maju dwa tysiące jedenastego roku w Archiwum Akt Nowych badacze znajdują meldunek z czerwca tysiąc dziewięćset czterdziestego czwartego. Napisano na nim: przesyłam informację od profesora Czochralskiego. Adresatem był wywiad Armii Krajowej."
+    },
+    {
+     "t": "29 czerwca 2011 roku senat Politechniki Warszawskiej oficjalnie go rehabilituje. Sześćdziesiąt sześć lat po tym, jak go wyrzucono.",
+     "s": "Dwudziestego dziewiątego czerwca dwa tysiące jedenastego roku senat Politechniki Warszawskiej oficjalnie go rehabilituje. Sześćdziesiąt sześć lat po tym, jak go wyrzucono."
+    }
+   ]
+  },
+  {
+   "image": "File:Kcynia , Prof. Jan Czochralski z Kcyni. Twórca Metody Otrzymywania Monokryształów - panoramio.jpg",
+   "move": "right",
+   "lines": [
+    {
+     "t": "Sejm ogłosił rok 2013 Rokiem Jana Czochralskiego. W całej Polsce ludzie wyciągali wtedy telefony i pokazywali je kamerom: oto kryształ Czochralskiego.",
+     "s": "Sejm ogłosił rok dwa tysiące trzynasty Rokiem Jana Czochralskiego. W całej Polsce ludzie wyciągali wtedy telefony i pokazywali je kamerom: oto kryształ Czochralskiego."
+    },
+    "Chłopak, który podarł świadectwo i obiecał wrócić do Kcyni dopiero jako sławny człowiek, dotrzymał słowa. Tylko jego sława dotarła do domu kilkadziesiąt lat za późno."
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Niezapisane Karty",
+    "title": "Dziękujemy za obejrzenie",
+    "sub": "Źródła i autorzy zdjęć są w opisie filmu"
+   },
+   "hold": 3,
+   "lines": [
+    "Jeśli znasz kogoś z polskiej historii, kogo świat zna lepiej niż my sami, napisz w komentarzu. Kolejne odcinki wybieramy właśnie stamtąd."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "002a-short-pioro",
+ "channel": "niezapisane-karty",
+ "lang": "pl",
+ "format": "short",
+ "related": "002-czochralski",
+ "title": "Pióro w tyglu, które zmieniło elektronikę #historia #polska",
+ "thumb_text": "Berlin, 1916",
+ "music": "warm",
+ "description": "Berlin, 1916. Cała historia Jana Czochralskiego w pełnym filmie na kanale.",
+ "tags": [
+  "Jan Czochralski",
+  "metoda Czochralskiego",
+  "krzem",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "card": {
+    "kicker": "Berlin",
+    "title": "1916"
+   },
+   "lines": [
+    {
+     "t": "Berlin, rok 1916. Chemik pisze notatki przy stole laboratoryjnym.",
+     "s": "Berlin, rok tysiąc dziewięćset szesnasty. Chemik pisze notatki przy stole laboratoryjnym."
+    },
+    "Według anegdoty zamiast do kałamarza zanurza pióro w tyglu z roztopioną cyną."
+   ]
+  },
+  {
+   "image": "File:Czochralski method used crucible 1.jpg",
+   "fit": "cover",
+   "move": "in",
+   "lines": [
+    "Wyciąga je, a za stalówką ciągnie się cienka nitka metalu. Jeden, nieprzerwany kryształ.",
+    "Z tej obserwacji powstała metoda, którą dziś hoduje się kryształy krzemu do każdego procesora."
+   ]
+  },
+  {
+   "image": "File:J. Czochralski ca 1910.jpg",
+   "fit": "cover",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "lines": [
+    "Chemik nazywał się Jan Czochralski i był synem stolarza z Kcyni.",
+    "Dlaczego własna uczelnia wyrzuciła go po wojnie? Cała historia jest w filmie pod tym Shortem."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Jan Czochralski, Wikipedia",
+   "url": "https://pl.wikipedia.org/wiki/Jan_Czochralski"
+  }
+ ],
+ "voice": {
+  "provider": "files",
+  "engine": "higgsfield text2speech_v2 elevenlabs",
+  "voice_id": "563f728c-e249-5a85-97ab-8461e8c09da6",
+  "name": "Desmond"
+ }
+}

@@ -1,0 +1,198 @@
+name: YouTube render
+
+# Renders faceless YouTube episodes (youtube/channels/<channel>/episodes/<id>/episode.json).
+# Runs on push when an episode.json changes, or by hand for one episode dir.
+on:
+  push:
+    branches: [main]
+    paths: ['youtube/channels/**/episode.json']
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: 'Episode dir, e.g. youtube/channels/niezapisane-karty/episodes/001-lukasiewicz'
+        required: true
+      max_scenes:
+        description: 'Render only the first N scenes (0 = all)'
+        default: '0'
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: yt-render-${{ github.sha }}-${{ inputs.episode || 'push' }}
+  cancel-in-progress: false
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      eps: ${{ steps.pick.outputs.eps }}
+      tts: ${{ steps.pick.outputs.tts }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - id: pick
+        run: |
+          if [ -n "${{ inputs.episode }}" ]; then
+            eps='["${{ inputs.episode }}"]'
+          else
+            eps=$(git diff --name-only HEAD~1 HEAD -- 'youtube/channels/**/episode.json' | xargs -r -n1 dirname | jq -R . | jq -cs .)
+          fi
+          echo "eps=$eps" >> "$GITHUB_OUTPUT"; echo "$eps"
+          # Chatterbox episodes with many lines are voiced in parallel shards first (CPU TTS is ~20 s per line)
+          tts=$(echo "$eps" | jq -r '.[]' | while read -r d; do
+            jq -e '(.voice.provider == "chatterbox") and ([.scenes[].lines // [] | length] | add > 12)' "$d/episode.json" > /dev/null \
+              && for s in $(seq 0 $((SHARDS - 1))); do jq -nc --arg e "$d" --argjson s "$s" '{episode: $e, shard: $s}'; done
+          done | jq -cs .)
+          echo "tts=$tts" >> "$GITHUB_OUTPUT"; echo "$tts"
+        env:
+          SHARDS: 10
+
+  tts:
+    needs: list
+    if: needs.list.outputs.tts != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJson(needs.list.outputs.tts) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decrypt voice reference
+        env:
+          VOICE_KEY: ${{ secrets.VOICE_KEY }}
+        run: if [ -n "$VOICE_KEY" ]; then openssl enc -d -aes-256-cbc -pbkdf2 -in youtube/voices/desmond-ref.wav.enc -out youtube/voices/desmond-ref.wav -pass env:VOICE_KEY; else echo "VOICE_KEY not set"; fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: youtube/pipeline/requirements.txt
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r youtube/pipeline/requirements.txt
+          pip install -q faster-whisper
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-chatterbox-whisper-v1
+      - name: Voice shard
+        run: python youtube/pipeline/tts_shard.py "${{ matrix.episode }}" tts-out "${{ matrix.shard }}" 10
+      - id: name
+        run: echo "n=$(basename '${{ matrix.episode }}')" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tts-${{ steps.name.outputs.n }}-${{ matrix.shard }}
+          path: tts-out/
+          retention-days: 3
+
+  render:
+    needs: [list, tts]
+    if: always() && needs.list.result == 'success' && needs.list.outputs.eps != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        episode: ${{ fromJson(needs.list.outputs.eps) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decrypt voice reference
+        env:
+          VOICE_KEY: ${{ secrets.VOICE_KEY }}
+        run: if [ -n "$VOICE_KEY" ]; then openssl enc -d -aes-256-cbc -pbkdf2 -in youtube/voices/desmond-ref.wav.enc -out youtube/voices/desmond-ref.wav -pass env:VOICE_KEY; else echo "VOICE_KEY not set"; fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: youtube/pipeline/requirements.txt
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r youtube/pipeline/requirements.txt
+          pip install -q faster-whisper
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-chatterbox-whisper-v1
+      - name: Restore Commons image cache (yt-out branch)
+        run: |
+          mkdir -p "$HOME/commons-cache"
+          if git fetch -q --depth 1 origin yt-out 2>/dev/null; then
+            git archive FETCH_HEAD _cache/commons 2>/dev/null | tar -x -C "$HOME/commons-cache" || true
+          fi
+          ls "$HOME/commons-cache/_cache/commons" 2>/dev/null | wc -l
+      - id: epname
+        run: echo "n=$(basename '${{ matrix.episode }}')" >> "$GITHUB_OUTPUT"
+      - name: Fetch pre-voiced lines (tts shards), if any
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: tts-${{ steps.epname.outputs.n }}-*
+          path: out/_work/tts
+          merge-multiple: true
+      - name: Render
+        env:
+          COMMONS_CACHE: ${{ github.workspace }}/../commons-cache-dir
+        run: |
+          mkdir -p "$COMMONS_CACHE"; cp -r "$HOME/commons-cache/_cache/commons/." "$COMMONS_CACHE/" 2>/dev/null || true
+          python youtube/pipeline/render.py "${{ matrix.episode }}" out --max-scenes "${{ inputs.max_scenes || 0 }}"
+      - name: Check narration (speech-to-text vs script)
+        run: python youtube/pipeline/qa.py "${{ matrix.episode }}" out
+      - name: Name artifact
+        id: name
+        run: echo "n=$(basename '${{ matrix.episode }}')" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yt-${{ steps.name.outputs.n }}
+          path: |
+            out/video.mp4
+            out/thumbnail.png
+            out/captions.srt
+            out/description.txt
+            out/meta.json
+            out/credits.json
+            out/qa.json
+            out/review/
+            out/shorts/
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yt-${{ steps.name.outputs.n }}-preview
+          path: |
+            out/thumbnail.png
+            out/review/
+            out/qa.json
+            out/sample.mp3
+          retention-days: 30
+      - name: Publish to yt-out branch (for review and Studio upload)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ep="${{ matrix.episode }}"; n=$(basename "$ep"); ch=$(basename "$(dirname "$(dirname "$ep")")")
+          url="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}"
+          if ! git clone -q --depth 1 --branch yt-out "$url" pub 2>/dev/null; then
+            mkdir pub && cd pub && git init -q -b yt-out && git remote add origin "$url" && cd ..
+          fi
+          dest="pub/$ch/$n"; rm -rf "$dest"; mkdir -p "$dest"
+          for f in thumbnail.png captions.srt description.txt meta.json credits.json qa.json sample.mp3; do
+            [ -f "out/$f" ] && cp "out/$f" "$dest/"
+          done
+          [ -d out/review ] && cp -r out/review "$dest/"
+          split -b 45m -d -a 2 out/video.mp4 "$dest/video.mp4.part"
+          mkdir -p pub/_cache/commons && cp -n "${{ github.workspace }}/../commons-cache-dir/"* pub/_cache/commons/ 2>/dev/null || true
+          sha256sum out/video.mp4 | cut -d' ' -f1 > "$dest/video.sha256"
+          cd pub
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "render $ch/$n (${GITHUB_SHA::7})"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin yt-out 2>/dev/null || true
+            git push -q origin HEAD:yt-out && break
+            sleep $((i * 5))
+          done

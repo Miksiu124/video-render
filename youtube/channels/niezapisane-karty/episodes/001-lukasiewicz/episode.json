@@ -1,0 +1,355 @@
+{
+ "id": "001-lukasiewicz",
+ "channel": "niezapisane-karty",
+ "lang": "pl",
+ "format": "long",
+ "title": "Spiskowiec, który oświetlił świat. Prawdziwa historia Ignacego Łukasiewicza",
+ "thumb_text": "Więzień, który oświetlił świat",
+ "music": "dark",
+ "description": "Zanim zapalił pierwszą lampę naftową, siedział w austriackim więzieniu jako przywódca spisku. Opowiadamy, jak aptekarz z Galicji zaczął przemysł naftowy, założył kopalnię w Bóbrce, która działa do dziś, i dlaczego mieszkańcy nazywali go dobrodziejem.",
+ "tags": [
+  "Ignacy Łukasiewicz",
+  "historia Polski",
+  "lampa naftowa",
+  "Bóbrka",
+  "Galicja",
+  "historia",
+  "ropa naftowa",
+  "wynalazki",
+  "polscy wynalazcy",
+  "XIX wiek"
+ ],
+ "sources": [
+  {
+   "title": "Ignacy Łukasiewicz, Wikipedia (z przypisami do PSB i biografii Franaszka i in.)",
+   "url": "https://pl.wikipedia.org/wiki/Ignacy_%C5%81ukasiewicz"
+  },
+  {
+   "title": "S. M. Brzozowski, Ignacy Łukasiewicz, Internetowy Polski Słownik Biograficzny",
+   "url": "https://www.ipsb.pl/"
+  },
+  {
+   "title": "Muzeum Przemysłu Naftowego i Gazowniczego im. I. Łukasiewicza w Bóbrce",
+   "url": "https://bobrka.pl/"
+  },
+  {
+   "title": "P. Franaszek i in., Ignacy Łukasiewicz. Prometeusz na ludzką miarę, PIW 2021",
+   "url": "https://www.piw.pl/"
+  }
+ ],
+ "scenes": [
+  {
+   "card": {
+    "kicker": "Lwów",
+    "title": "31 lipca 1853",
+    "sub": "Szpital powszechny na Łyczakowie"
+   },
+   "chapter": "Noc w szpitalu",
+   "lines": [
+    "Lwów, lato tysiąc osiemset pięćdziesiątego trzeciego roku.",
+    "W szpitalu na Łyczakowie lekarze muszą przeprowadzić pilną operację. W nocy.",
+    "Świece i lampy oliwne dają słabe, migoczące światło. Przy takim świetle chirurg łatwo popełnia błąd.",
+    "Tej nocy na sali operacyjnej pali się coś nowego. Szklana lampa z płomieniem jasnym i równym, jakiego nikt tam wcześniej nie widział."
+   ]
+  },
+  {
+   "image": "File:Ignacy Łukasiewicz lamp, Lviv pharmacy.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "lines": [
+    "Paliła się w niej nafta, czyli płyn, który niedawno wydestylowano z ropy naftowej. Do tej pory ropa w Galicji była dla ludzi śmierdzącą mazią. Używano jej najwyżej jako smaru do wozów albo lekarstwa dla bydła.",
+    "Lampę przygotował młody aptekarz. Kilka lat wcześniej siedział w austriackim więzieniu jako przywódca spisku.",
+    "Nazywał się Ignacy Łukasiewicz. To jest historia o tym, jak więzień polityczny zapalił światło, które zmieniło cały świat."
+   ]
+  },
+  {
+   "image": "File:Ignacy Lukasiewicz.jpg",
+   "thumb": true,
+   "fit": "contain",
+   "chapter": "Syn żołnierza Kościuszki",
+   "lines": [
+    {
+     "t": "Urodził się w marcu 1822 roku we wsi Zaduszniki, niedaleko Mielca.",
+     "s": "Urodził się w marcu tysiąc osiemset dwudziestego drugiego roku we wsi Zaduszniki, niedaleko Mielca."
+    },
+    "Jego ojciec, Józef, walczył kiedyś u boku Tadeusza Kościuszki. W domu mówiło się o Polsce, której nie było na mapach.",
+    "Rodzina przeniosła się do Rzeszowa, a Ignacy poszedł do gimnazjum pijarów. Nauczył się tam łaciny i niemieckiego. Ta wiedza przyda mu się bardziej, niż ktokolwiek przypuszczał."
+   ]
+  },
+  {
+   "map": {
+    "title": "Galicja Łukasiewicza",
+    "bbox": [
+     19.4,
+     49.3,
+     24.4,
+     50.8
+    ],
+    "points": [
+     {
+      "name": "Zaduszniki",
+      "lonlat": [
+       21.52,
+       50.47
+      ],
+      "hl": true
+     },
+     {
+      "name": "Rzeszów",
+      "lonlat": [
+       22.0,
+       50.04
+      ],
+      "label": "left"
+     },
+     {
+      "name": "Łańcut",
+      "lonlat": [
+       22.23,
+       50.07
+      ]
+     },
+     {
+      "name": "Lwów",
+      "lonlat": [
+       24.03,
+       49.84
+      ]
+     },
+     {
+      "name": "Kraków",
+      "lonlat": [
+       19.94,
+       50.06
+      ]
+     }
+    ],
+    "note": "Granice współczesne, dla orientacji"
+   },
+   "lines": [
+    {
+     "t": "W 1836 roku umiera ojciec. Matka nie jest w stanie utrzymać dwóch uczących się synów.",
+     "s": "W tysiąc osiemset trzydziestym szóstym roku umiera ojciec. Matka nie jest w stanie utrzymać dwóch uczących się synów."
+    },
+    "Czternastoletni Ignacy musi przerwać szkołę i iść do pracy. Trafia na praktykę do apteki w Łańcucie.",
+    "Apteka była wtedy czymś więcej niż sklepem z lekami. To było laboratorium, w którym ważyło się, mieszało i destylowało. Dla ciekawego chłopaka to była prawdziwa szkoła chemii."
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Rzeszów, 1845",
+    "title": "Spisek w aptece"
+   },
+   "chapter": "Spisek w aptece",
+   "lines": [
+    "Po zdanym egzaminie aptekarskim Łukasiewicz wraca do Rzeszowa i zaczyna pracę w aptece Pod Czarnym Orłem.",
+    "Za dnia sprzedaje leki. Wieczorami robi coś znacznie bardziej niebezpiecznego.",
+    "W tysiąc osiemset czterdziestym piątym roku zostaje zaprzysiężony jako agent Towarzystwa Demokratycznego Polskiego, konspiracji, która przygotowuje powstanie przeciwko Austrii.",
+    "Za jego sprawą apteka staje się ośrodkiem konspiracji. Pod szyldem z czarnym orłem spotykają się spiskowcy."
+   ]
+  },
+  {
+   "image": "File:Rzeszów-RuskaWieś-Staromieście 1860.png",
+   "fit": "contain",
+   "lines": [
+    "Powstanie miało wybuchnąć w nocy z dwudziestego pierwszego na dwudziestego drugiego lutego tysiąc osiemset czterdziestego szóstego roku.",
+    "Kilka dni wcześniej spiskowcy mieli spotkać się w Rzeszowie pod pretekstem karnawałowego balu.",
+    "Ale burmistrz odkrył plan. Odwołał bal, otoczył miasto wojskiem i zaczął aresztowania.",
+    "Dziewiętnastego lutego żołnierze weszli do apteki. Łukasiewicza zatrzymano jako przywódcę spisku."
+   ]
+  },
+  {
+   "image": "File:Galician slaughter in 1846.PNG",
+   "fit": "contain",
+   "lines": [
+    "To był czarny rok dla Galicji. Powstanie upadło, a w zachodniej części kraju wybuchła rabacja, chłopski bunt, w którym zginęło wielu ziemian.",
+    "Łukasiewicz trafił najpierw do celi w rzeszowskim zamku, a potem do więzienia we Lwowie.",
+    "Spędził za kratami prawie dwa lata. Wyszedł dopiero w grudniu tysiąc osiemset czterdziestego siódmego roku, z braku dowodów.",
+    "Był wolny, ale tylko trochę. Policja dalej go obserwowała, a on nie mógł opuszczać Lwowa."
+   ]
+  },
+  {
+   "image": "File:AptekaMikolaschaLwow.jpg",
+   "chapter": "Laboratorium pod Złotą Gwiazdą",
+   "lines": [
+    "Ten zakaz okazał się szczęściem w nieszczęściu. W sierpniu tysiąc osiemset czterdziestego ósmego roku Łukasiewicz dostaje pracę w jednej z najlepszych aptek w mieście.",
+    "To apteka Pod Złotą Gwiazdą, której właścicielem był Piotr Mikolasch.",
+    "Mikolasch pomaga mu uzyskać zgodę na wyjazd na studia. Łukasiewicz studiuje farmację w Krakowie, a dyplom magistra zdobywa w Wiedniu w lipcu tysiąc osiemset pięćdziesiątego drugiego roku."
+   ]
+  },
+  {
+   "image": "File:Дистилятор нафти в аптеці-музей Йогана Зега.jpg",
+   "lines": [
+    "Po powrocie do Lwowa razem z drugim asystentem, Janem Zehem, zajmuje się zadaniem, które zlecił im szef. Mają sprawdzić, co da się zrobić z ropy naftowej, którą chłopi przynoszą z podkarpackich wsi.",
+    "Mikolasch liczył na nowe lekarstwo. Kiedy nic z tego nie wyszło, stracił zainteresowanie.",
+    "Ale dwaj asystenci pracowali dalej. Na przełomie tysiąc osiemset pięćdziesiątego drugiego i pięćdziesiątego trzeciego roku, dzięki destylacji frakcjonowanej, otrzymali czystą naftę."
+   ]
+  },
+  {
+   "image": "File:Muzeum Regionalne PTTK w Gorlicach 052.JPG",
+   "chapter": "Pierwsza lampa",
+   "lines": [
+    "Pozostał jeden problem. Nafta w zwykłej lampie oliwnej kopciła i była groźna.",
+    "Łukasiewicz zaprojektował więc nową lampę, z odpowiednim knotem, zbiorniczkiem i szklanym kominem, który dawał płomieniowi dość powietrza.",
+    "Pierwsza taka lampa oświetliła wystawę apteki. Przechodnie zatrzymywali się, żeby zobaczyć to dziwne, jasne światło.",
+    "A potem przyszła tamta noc w szpitalu na Łyczakowie. Dziś trzydziesty pierwszy lipca tysiąc osiemset pięćdziesiątego trzeciego roku uznaje się za symboliczną datę narodzin przemysłu naftowego w Polsce."
+   ]
+  },
+  {
+   "image": "File:Gorlitz. po 1906 (69126971).jpg",
+   "chapter": "Gorlice i Bóbrka",
+   "lines": [
+    "Łukasiewicz rozumie, że lampa to dopiero początek. Żeby oświetlić miasta, potrzeba dużo ropy. A ropa jest w górach, nie we Lwowie.",
+    "Na początku tysiąc osiemset pięćdziesiątego czwartego roku przenosi się do Gorlic, blisko terenów, gdzie ropa sama wypływa na powierzchnię.",
+    "W tym samym roku na skrzyżowaniu dzisiejszych ulic Węgierskiej i Kościuszki w Gorlicach zapala się latarnia naftowa. Uważa się ją za pierwszą uliczną lampę naftową na świecie."
+   ]
+  },
+  {
+   "image": "File:Bobrka Museum of Oil and Gas Industry 2018 P02 Wiktor pit.jpg",
+   "lines": [
+    "Jeszcze w tysiąc osiemset pięćdziesiątym czwartym roku Łukasiewicz zakłada ze wspólnikiem, Tytusem Trzecieskim, kopalnię ropy w Bóbrce koło Krosna.",
+    "Ropę wydobywa się tam z kopanek, ręcznie kopanych szybów, umocnionych drewnem.",
+    "Ta kopalnia jest uważana za najstarszą na świecie. I co najbardziej zaskakujące, wciąż działa. Obok niej jest dziś muzeum przemysłu naftowego."
+   ]
+  },
+  {
+   "map": {
+    "title": "Zagłębie naftowe",
+    "bbox": [
+     20.4,
+     49.4,
+     22.2,
+     50.0
+    ],
+    "points": [
+     {
+      "name": "Gorlice",
+      "lonlat": [
+       21.16,
+       49.65
+      ],
+      "hl": true
+     },
+     {
+      "name": "Bóbrka",
+      "lonlat": [
+       21.72,
+       49.62
+      ],
+      "hl": true
+     },
+     {
+      "name": "Krosno",
+      "lonlat": [
+       21.77,
+       49.69
+      ]
+     },
+     {
+      "name": "Jasło",
+      "lonlat": [
+       21.47,
+       49.75
+      ]
+     },
+     {
+      "name": "Klęczany",
+      "lonlat": [
+       20.75,
+       49.64
+      ],
+      "label": "left"
+     },
+     {
+      "name": "Chorkówka",
+      "lonlat": [
+       21.67,
+       49.64
+      ],
+      "label": "left"
+     }
+    ],
+    "note": "Granice współczesne, dla orientacji"
+   },
+   "lines": [
+    "W kolejnych latach powstają rafinerie. W tysiąc osiemset pięćdziesiątym siódmym roku w Klęczanach koło Nowego Sącza, później w Polance pod Krosnem.",
+    "Robi się z ropy nie tylko naftę, ale też smary, oleje i asfalt.",
+    {
+     "t": "W 1865 roku Łukasiewicz kupuje wieś Chorkówkę i buduje tam nowoczesną rafinerię.",
+     "s": "W tysiąc osiemset sześćdziesiątym piątym roku Łukasiewicz kupuje wieś Chorkówkę i buduje tam nowoczesną rafinerię."
+    }
+   ]
+  },
+  {
+   "card": {
+    "kicker": "1859",
+    "title": "Cena sukcesu"
+   },
+   "lines": [
+    "Życie prywatne go jednak nie oszczędza.",
+    "W tysiąc osiemset pięćdziesiątym siódmym roku żeni się z Honoratą Stacherską. Rok później rodzi im się córka, Marianna.",
+    "Dziewczynka umiera, zanim skończyła dwa lata. To było ich jedyne dziecko.",
+    "Mniej więcej w tym samym czasie ogień niszczy jego rafinerię. Łukasiewicz buduje ją od nowa."
+   ]
+  },
+  {
+   "image": "File:Zaglebie krosnienskie - Szyb \"Ignacy\". 1936-1939 (69702526).jpg",
+   "chapter": "Szejk z Galicji",
+   "lines": [
+    "Z czasem Łukasiewicz staje się bardzo bogaty. Mógłby żyć jak naftowy magnat. Robi jednak coś, co w tamtych czasach było rzadkością.",
+    "Zakłada dla robotników kasy zapomogowe i coś w rodzaju funduszu emerytalnego. Walczy z pijaństwem i biedą we wsiach.",
+    "Finansuje drogi, mosty, szkoły i szpitale. Namawia też innych do zakładania własnych kopalń, zamiast trzymać cały biznes w swoich rękach.",
+    "W czasie powstania styczniowego wspiera powstańców pieniędzmi, a potem pomaga uchodźcom."
+   ]
+  },
+  {
+   "image": "File:Krosno. Podsienia w rynku. ante 1905 (69702207).jpg",
+   "lines": [
+    "Dostaje honorowe obywatelstwo Jasła i Krosna. Papież Pius dziewiąty nadaje mu tytuł szambelana papieskiego.",
+    "W tysiąc osiemset siedemdziesiątym siódmym roku organizuje we Lwowie kongres naftowy i zakłada Krajowe Towarzystwo Naftowe.",
+    "Zostaje też posłem na Sejm Krajowy Galicji. Dawny więzień polityczny siedzi teraz w parlamencie."
+   ]
+  },
+  {
+   "image": "File:Zręcin, cmentarz, grób Ignacego Łukasiewicza (HB2).jpg",
+   "chapter": "Ostatnia zima",
+   "lines": [
+    "Zimą tysiąc osiemset osiemdziesiątego drugiego roku Łukasiewicz ciężko choruje na zapalenie płuc.",
+    "Umiera siódmego stycznia w Chorkówce. Ma pięćdziesiąt dziewięć lat.",
+    "Zostaje pochowany na cmentarzu w Zręcinie, obok kościoła, który sam pomógł zbudować."
+   ]
+  },
+  {
+   "image": "File:Bobrka First Oil Well Obelisk 2018.jpg",
+   "chapter": "Co zostało",
+   "lines": [
+    "Dziś jego imię nosi Politechnika Rzeszowska, sieć instytutów badawczych, szkoły, ulice i mosty.",
+    {
+     "t": "Sejm i Senat ogłosiły rok 2022 Rokiem Ignacego Łukasiewicza.",
+     "s": "Sejm i Senat ogłosiły rok dwa tysiące dwudziesty drugi Rokiem Ignacego Łukasiewicza."
+    },
+    "Ale najlepszym pomnikiem jest coś prostszego. Przez kilkadziesiąt lat lampy naftowe świeciły w milionach domów na całym świecie, zanim zastąpiła je elektryczność.",
+    "Wszystko zaczęło się od aptekarza, który po wyjściu z więzienia nie mógł opuścić miasta. I od jednej nocy w szpitalu, kiedy ktoś pierwszy raz zapalił naftę."
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Niezapisane Karty",
+    "title": "Dziękujemy za obejrzenie",
+    "sub": "Źródła i autorzy zdjęć są w opisie filmu"
+   },
+   "hold": 3,
+   "lines": [
+    "Jeśli znasz inną postać z polskiej historii, o której mało kto pamięta, napisz w komentarzu. Kolejne historie wybieramy właśnie stamtąd."
+   ]
+  }
+ ],
+ "voice": {
+  "provider": "files",
+  "engine": "higgsfield text2speech_v2 elevenlabs",
+  "voice_id": "563f728c-e249-5a85-97ab-8461e8c09da6",
+  "name": "Desmond"
+ }
+}

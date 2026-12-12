@@ -1,0 +1,64 @@
+{
+ "id": "002b-short-wymazany",
+ "channel": "niezapisane-karty",
+ "lang": "pl",
+ "format": "short",
+ "related": "002-czochralski",
+ "title": "Wyrzucili go z uczelni. Przeprosili po 66 latach #historia #polska",
+ "thumb_text": "1945–2011",
+ "music": "dark",
+ "description": "Jan Czochralski: uniewinniony w 1945, a mimo to wykluczony. Cała historia w pełnym filmie na kanale.",
+ "tags": [
+  "Jan Czochralski",
+  "Politechnika Warszawska",
+  "Armia Krajowa",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "image": "File:Gmach Główny Politechniki Warszawskiej po wyzwoleniu.jpg",
+   "fit": "cover",
+   "move": "in",
+   "lines": [
+    {
+     "t": "Grudzień 1945. Senat Politechniki Warszawskiej odmawia przyjęcia do pracy swojego profesora.",
+     "s": "Grudzień tysiąc dziewięćset czterdziestego piątego. Senat Politechniki Warszawskiej odmawia przyjęcia do pracy swojego profesora."
+    },
+    "Kilka miesięcy wcześniej sąd uniewinnił go od zarzutu współpracy z Niemcami. Nie pomogło."
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Archiwum Akt Nowych",
+    "title": "Maj 2011"
+   },
+   "lines": [
+    {
+     "t": "W 2011 roku w archiwum znaleziono meldunek z 1944. Profesor przekazywał informacje wywiadowi Armii Krajowej.",
+     "s": "W dwa tysiące jedenastym roku w archiwum znaleziono meldunek z tysiąc dziewięćset czterdziestego czwartego. Profesor przekazywał informacje wywiadowi Armii Krajowej."
+    },
+    "Dopiero wtedy uczelnia oficjalnie go zrehabilitowała."
+   ]
+  },
+  {
+   "image": "File:Silicon wafer close view.jpg",
+   "fit": "cover",
+   "lines": [
+    "Ten profesor to Jan Czochralski. Jego metodą hoduje się kryształy krzemu do każdego telefonu.",
+    "Pełna historia jest w filmie pod tym Shortem."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Jan Czochralski, Wikipedia",
+   "url": "https://pl.wikipedia.org/wiki/Jan_Czochralski"
+  }
+ ],
+ "voice": {
+  "provider": "files",
+  "engine": "higgsfield text2speech_v2 elevenlabs",
+  "voice_id": "563f728c-e249-5a85-97ab-8461e8c09da6",
+  "name": "Desmond"
+ }
+}

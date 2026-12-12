@@ -1,0 +1,174 @@
+{
+ "id": "002-wynagrodzenia",
+ "channel": "polska-w-pikselach",
+ "lang": "pl",
+ "format": "short",
+ "title": "Najniższe pensje w Polsce? To NIE Podkarpacie #polska #mapy",
+ "thumb_text": "Gdzie zarabia się najmniej?",
+ "music": "warm",
+ "description": "Przeciętne miesięczne wynagrodzenie brutto w województwach w 2024 roku według GUS. Najwięcej: mazowieckie (9488,94 zł), najmniej: warmińsko-mazurskie (7133,90 zł). Różnica to ponad 2350 zł. To średnie brutto, a nie mediana.",
+ "tags": [
+  "zarobki w Polsce",
+  "średnia pensja",
+  "wynagrodzenie brutto",
+  "województwa",
+  "mapa Polski",
+  "dane GUS",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "GUS, Obwieszczenie Prezesa GUS z 19.11.2025 w sprawie przeciętnego miesięcznego wynagrodzenia brutto w gospodarce narodowej w województwach w 2024 r.",
+   "url": "https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/obwieszczenie-w-sprawie-wysokosci-przecietnego-miesiecznego-wynagrodzenia-brutto-w-gospodarce-narodowej-w-wojewodztwach-w-2024-r-,295,11.html"
+  },
+  {
+   "title": "Granice województw: Natural Earth (domena publiczna)",
+   "url": "https://www.naturalearthdata.com/"
+  }
+ ],
+ "voice": {
+  "provider": "files",
+  "engine": "higgsfield text2speech_v2 elevenlabs",
+  "voice_id": "563f728c-e249-5a85-97ab-8461e8c09da6",
+  "name": "Desmond"
+ },
+ "scenes": [
+  {
+   "card": {
+    "kicker": "Pensje w Polsce",
+    "title": "Gdzie zarabia się najmniej?"
+   },
+   "lines": [
+    "Gdzie w Polsce zarabia się najmniej?",
+    "Większość obstawia Podkarpacie."
+   ]
+  },
+  {
+   "choropleth": {
+    "title": "Średnia pensja brutto, 2024",
+    "note": "zł miesięcznie · GUS",
+    "values": {
+     "dolnośląskie": 8360,
+     "kujawsko-pomorskie": 7323,
+     "lubelskie": 7374,
+     "lubuskie": 7425,
+     "łódzkie": 7647,
+     "małopolskie": 8249,
+     "mazowieckie": 9489,
+     "opolskie": 7536,
+     "podkarpackie": 7176,
+     "podlaskie": 7446,
+     "pomorskie": 8067,
+     "śląskie": 8096,
+     "świętokrzyskie": 7237,
+     "warmińsko-mazurskie": 7134,
+     "wielkopolskie": 7428,
+     "zachodniopomorskie": 7513
+    },
+    "fmt": "{:,.0f}",
+    "unit": "",
+    "hl": [
+     "podkarpackie",
+     "warmińsko-mazurskie"
+    ]
+   },
+   "lines": [
+    {
+     "t": "Blisko. Podkarpackie jest przedostatnie: średnio 7176 zł brutto w 2024 roku.",
+     "s": "Blisko. Podkarpackie jest przedostatnie: średnio siedem tysięcy sto siedemdziesiąt sześć złotych brutto w dwa tysiące dwudziestym czwartym roku."
+    },
+    {
+     "t": "Ostatnie jest warmińsko-mazurskie: 7134 zł.",
+     "s": "Ostatnie jest warmińsko-mazurskie: siedem tysięcy sto trzydzieści cztery złote."
+    }
+   ]
+  },
+  {
+   "bars": {
+    "title": "Ranking pensji",
+    "note": "średnia brutto, zł · GUS, 2024",
+    "rows": [
+     [
+      "mazowieckie",
+      9489
+     ],
+     [
+      "dolnośląskie",
+      8360
+     ],
+     [
+      "małopolskie",
+      8249
+     ],
+     [
+      "śląskie",
+      8096
+     ],
+     [
+      "pomorskie",
+      8067
+     ],
+     [
+      "łódzkie",
+      7647
+     ],
+     [
+      "opolskie",
+      7536
+     ],
+     [
+      "zachodniopomorskie",
+      7513
+     ],
+     [
+      "podlaskie",
+      7446
+     ],
+     [
+      "wielkopolskie",
+      7428
+     ],
+     [
+      "lubuskie",
+      7425
+     ],
+     [
+      "lubelskie",
+      7374
+     ],
+     [
+      "kujawsko-pomorskie",
+      7323
+     ],
+     [
+      "świętokrzyskie",
+      7237
+     ],
+     [
+      "podkarpackie",
+      7176
+     ],
+     [
+      "warmińsko-mazurskie",
+      7134
+     ]
+    ],
+    "fmt": "{:,.0f}",
+    "unit": " zł",
+    "hl": [
+     "mazowieckie",
+     "podkarpackie",
+     "warmińsko-mazurskie"
+    ]
+   },
+   "lines": [
+    {
+     "t": "Na szczycie mazowieckie: 9489 zł. To o 2355 zł więcej niż na Warmii i Mazurach.",
+     "s": "Na szczycie mazowieckie: dziewięć tysięcy czterysta osiemdziesiąt dziewięć złotych. To o dwa tysiące trzysta pięćdziesiąt pięć złotych więcej niż na Warmii i Mazurach."
+    },
+    "To średnia, a nie to, co dostaje większość ludzi. Jak to wygląda u ciebie?"
+   ]
+  }
+ ],
+ "rev": 2
+}

@@ -1,0 +1,64 @@
+{
+ "id": "003b-short-glod",
+ "channel": "niezapisane-karty",
+ "lang": "pl",
+ "format": "short",
+ "related": "003-strzelecki",
+ "title": "Polak, który karmił 200 tysięcy irlandzkich dzieci #historia #polska",
+ "thumb_text": "Irlandia, 1847",
+ "music": "warm",
+ "description": "Irlandia, 1847. Paweł Edmund Strzelecki i jego pomysł, który ratował dzieci w czasie Wielkiego Głodu. Cała historia w pełnym filmie na kanale.",
+ "tags": [
+  "Paweł Edmund Strzelecki",
+  "Wielki Głód w Irlandii",
+  "Irlandia",
+  "historia Polski",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "Paweł Edmund Strzelecki, Wikipedia",
+   "url": "https://pl.wikipedia.org/wiki/Pawe%C5%82_Edmund_Strzelecki"
+  }
+ ],
+ "voice": {
+  "provider": "chatterbox",
+  "ref": "../voices/desmond-ref.wav",
+  "cfg_weight": 0.5,
+  "name": "Desmond (klon Chatterbox)"
+ },
+ "scenes": [
+  {
+   "image": "File:Skibbereen by James Mahony, 1847.JPG",
+   "fit": "contain",
+   "lines": [
+    {
+     "t": "Irlandia, rok 1847. Trwa Wielki Głód.",
+     "s": "Irlandia, rok tysiąc osiemset czterdziesty siódmy. Trwa Wielki Głód."
+    },
+    "Brytyjczycy zbierają pieniądze na pomoc, ale potrzebują kogoś, komu Irlandczycy zaufają."
+   ]
+  },
+  {
+   "image": "File:Photographic portrait of Paweł Edmund Strzelecki, ca 1845 (defects reduced).jpg",
+   "fit": "contain",
+   "lines": [
+    "Wysyłają Polaka. Paweł Edmund Strzelecki objeżdża najbiedniejsze hrabstwa.",
+    "I wpada na prosty pomysł: karmić dzieci w szkołach, bez względu na wyznanie."
+   ]
+  },
+  {
+   "image": "File:Sir Paweł Edmund Strzelecki (Memorial Plaque Clerys Department Store)-113492.jpg",
+   "fit": "cover",
+   "move": "in",
+   "lines": [
+    {
+     "t": "W 1848 roku program obejmuje ponad 200 tysięcy dzieci.",
+     "s": "W tysiąc osiemset czterdziestym ósmym roku program obejmuje ponad dwieście tysięcy dzieci."
+    },
+    "A wcześniej ten sam człowiek nazwał najwyższą górę Australii. Cała historia jest w filmie pod tym Shortem."
+   ]
+  }
+ ],
+ "rev": 2
+}

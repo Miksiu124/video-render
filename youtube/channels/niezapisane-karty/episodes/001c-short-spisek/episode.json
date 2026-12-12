@@ -1,0 +1,106 @@
+{
+ "id": "001c-short-spisek",
+ "channel": "niezapisane-karty",
+ "lang": "pl",
+ "format": "short",
+ "related": "001-lukasiewicz",
+ "title": "Aptekarz, który ukrywał spisek w aptece #historia #polska",
+ "thumb_text": "Spisek w aptece",
+ "music": "dark",
+ "description": "Rzeszów, 1846. Cała historia Ignacego Łukasiewicza w pełnym filmie na kanale.",
+ "tags": [
+  "Ignacy Łukasiewicz",
+  "Rzeszów",
+  "1846",
+  "historia Polski",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "Ignacy Łukasiewicz, Wikipedia",
+   "url": "https://pl.wikipedia.org/wiki/Ignacy_%C5%81ukasiewicz"
+  }
+ ],
+ "scenes": [
+  {
+   "card": {
+    "kicker": "Rzeszów",
+    "title": "Luty 1846"
+   },
+   "lines": [
+    "Za dnia sprzedawał leki. Wieczorami przygotowywał powstanie.",
+    "Apteka w Rzeszowie była punktem kontaktowym spiskowców."
+   ]
+  },
+  {
+   "move": "in",
+   "lines": [
+    {
+     "t": "Powstanie miało wybuchnąć w lutym 1846 roku. Ale burmistrz odkrył plan i otoczył miasto wojskiem.",
+     "s": "Powstanie miało wybuchnąć w lutym tysiąc osiemset czterdziestego szóstego roku. Ale burmistrz odkrył plan i otoczył miasto wojskiem."
+    },
+    {
+     "t": "19 lutego żołnierze weszli do apteki i aresztowali jej pomocnika jako przywódcę spisku.",
+     "s": "Dziewiętnastego lutego żołnierze weszli do apteki i aresztowali jej pomocnika jako przywódcę spisku."
+    }
+   ],
+   "map": {
+    "title": "Rzeszów, 1846",
+    "bbox": [
+     21.0,
+     49.5,
+     23.0,
+     50.6
+    ],
+    "points": [
+     {
+      "name": "Rzeszów",
+      "lonlat": [
+       22.0,
+       50.04
+      ],
+      "hl": true,
+      "label": "left"
+     },
+     {
+      "name": "Łańcut",
+      "lonlat": [
+       22.23,
+       50.07
+      ]
+     },
+     {
+      "name": "Przemyśl",
+      "lonlat": [
+       22.77,
+       49.78
+      ],
+      "label": "left"
+     },
+     {
+      "name": "Krosno",
+      "lonlat": [
+       21.77,
+       49.69
+      ]
+     }
+    ],
+    "note": "Granice współczesne, dla orientacji"
+   }
+  },
+  {
+   "image": "File:Ignacy Lukasiewicz.jpg",
+   "fit": "contain",
+   "lines": [
+    "Spędził w więzieniu prawie dwa lata. Później zbudował lampę naftową i założył kopalnię ropy uważaną za najstarszą na świecie.",
+    "Nazywał się Ignacy Łukasiewicz. Cała historia jest w filmie pod tym Shortem."
+   ]
+  }
+ ],
+ "voice": {
+  "provider": "files",
+  "engine": "higgsfield text2speech_v2 elevenlabs",
+  "voice_id": "563f728c-e249-5a85-97ab-8461e8c09da6",
+  "name": "Desmond"
+ }
+}

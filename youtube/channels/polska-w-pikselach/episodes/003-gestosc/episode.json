@@ -1,0 +1,176 @@
+{
+ "id": "003-gestosc",
+ "channel": "polska-w-pikselach",
+ "lang": "pl",
+ "format": "short",
+ "title": "Najgęściej zaludnione województwo to NIE mazowieckie #polska #mapy",
+ "thumb_text": "Gdzie jest najciaśniej?",
+ "music": "warm",
+ "description": "Gęstość zaludnienia województw (osoby na km²), policzona z liczby ludności GUS na 30 czerwca 2024 r. i powierzchni województw. Najgęściej: śląskie (ok. 349), najluźniej: podlaskie i warmińsko-mazurskie (ok. 56). Średnia dla Polski: ok. 120.",
+ "tags": [
+  "gęstość zaludnienia",
+  "ludność Polski",
+  "województwa",
+  "mapa Polski",
+  "dane GUS",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "GUS, Ludność. Stan i struktura oraz ruch naturalny w przekroju terytorialnym, stan na 30.06.2024 (tabela województw w artykule Wikipedii 'Podział administracyjny Polski')",
+   "url": "https://pl.wikipedia.org/wiki/Podzia%C5%82_administracyjny_Polski"
+  },
+  {
+   "title": "Granice województw: Natural Earth (domena publiczna)",
+   "url": "https://www.naturalearthdata.com/"
+  }
+ ],
+ "voice": {
+  "provider": "files",
+  "engine": "higgsfield text2speech_v2 elevenlabs",
+  "voice_id": "563f728c-e249-5a85-97ab-8461e8c09da6",
+  "name": "Desmond"
+ },
+ "scenes": [
+  {
+   "card": {
+    "kicker": "Ludność Polski",
+    "title": "Gdzie jest najciaśniej?"
+   },
+   "lines": [
+    "Które województwo jest najgęściej zaludnione?",
+    "Pierwsza myśl: mazowieckie, bo Warszawa."
+   ]
+  },
+  {
+   "choropleth": {
+    "title": "Gęstość zaludnienia, 2024",
+    "note": "osoby na km² · GUS, 30.06.2024",
+    "values": {
+     "dolnośląskie": 144,
+     "kujawsko-pomorskie": 111,
+     "lubelskie": 80,
+     "lubuskie": 69,
+     "łódzkie": 129,
+     "małopolskie": 226,
+     "mazowieckie": 155,
+     "opolskie": 99,
+     "podkarpackie": 116,
+     "podlaskie": 56,
+     "pomorskie": 129,
+     "śląskie": 349,
+     "świętokrzyskie": 99,
+     "warmińsko-mazurskie": 56,
+     "wielkopolskie": 117,
+     "zachodniopomorskie": 71
+    },
+    "fmt": "{:,.0f}",
+    "unit": "",
+    "hl": [
+     "śląskie",
+     "mazowieckie"
+    ]
+   },
+   "lines": [
+    {
+     "t": "Nie. Mazowieckie ma około 155 osób na kilometr kwadratowy i jest dopiero trzecie.",
+     "s": "Nie. Mazowieckie ma około stu pięćdziesięciu pięciu osób na kilometr kwadratowy i jest dopiero trzecie."
+    },
+    {
+     "t": "Rekord ma śląskie: prawie 350 osób na kilometr kwadratowy. Drugie jest małopolskie, około 226.",
+     "s": "Rekord ma śląskie: prawie trzysta pięćdziesiąt osób na kilometr kwadratowy. Drugie jest małopolskie, około dwustu dwudziestu sześciu."
+    }
+   ]
+  },
+  {
+   "bars": {
+    "title": "Ranking gęstości",
+    "note": "osoby na km² · GUS, 30.06.2024",
+    "rows": [
+     [
+      "śląskie",
+      349
+     ],
+     [
+      "małopolskie",
+      226
+     ],
+     [
+      "mazowieckie",
+      155
+     ],
+     [
+      "dolnośląskie",
+      144
+     ],
+     [
+      "łódzkie",
+      129
+     ],
+     [
+      "pomorskie",
+      129
+     ],
+     [
+      "wielkopolskie",
+      117
+     ],
+     [
+      "podkarpackie",
+      116
+     ],
+     [
+      "kujawsko-pomorskie",
+      111
+     ],
+     [
+      "opolskie",
+      99
+     ],
+     [
+      "świętokrzyskie",
+      99
+     ],
+     [
+      "lubelskie",
+      80
+     ],
+     [
+      "zachodniopomorskie",
+      71
+     ],
+     [
+      "lubuskie",
+      69
+     ],
+     [
+      "podlaskie",
+      56
+     ],
+     [
+      "warmińsko-mazurskie",
+      56
+     ]
+    ],
+    "fmt": "{:,.0f}",
+    "unit": "",
+    "hl": [
+     "śląskie",
+     "podlaskie",
+     "warmińsko-mazurskie"
+    ]
+   },
+   "lines": [
+    {
+     "t": "Najluźniej jest w podlaskim i warmińsko-mazurskim: po około 56 osób. Ponad sześć razy mniej niż na Śląsku.",
+     "s": "Najluźniej jest w podlaskim i warmińsko-mazurskim: po około pięćdziesiąt sześć osób. Ponad sześć razy mniej niż na Śląsku."
+    },
+    {
+     "t": "Średnia dla Polski to około 120. U ciebie jest gęściej czy luźniej?",
+     "s": "Średnia dla Polski to około stu dwudziestu. U ciebie jest gęściej czy luźniej?"
+    }
+   ]
+  }
+ ],
+ "rev": 2
+}
