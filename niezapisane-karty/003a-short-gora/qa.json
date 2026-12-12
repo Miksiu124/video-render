@@ -1,0 +1,56 @@
+{
+ "lines": [
+  {
+   "text": "Najwyższa góra Australii nazywa się Kościuszko.",
+   "wer": 0.0,
+   "heard": "najwyższa góra australii nazywa się kościuszko",
+   "takes": 1,
+   "seconds": 2.68
+  },
+  {
+   "text": "Skąd na drugim końcu świata polskie nazwisko?",
+   "wer": 0.0,
+   "heard": "skąd na drugim końcu świata polskie nazwisko",
+   "takes": 1,
+   "seconds": 2.81
+  },
+  {
+   "text": "W tysiąc osiemset czterdziestym roku na szczyt wchodzi Paweł Edmund Strzelecki, samouk z Wielkopolski.",
+   "wer": 0.357,
+   "heard": "w 1840 roku na szczyt wchodzi paweł edmunds strzelecki samób z wielkopolski",
+   "takes": 3,
+   "seconds": 5.67
+  },
+  {
+   "text": "Łagodny kształt góry przypomina mu krakowski kopiec Kościuszki. I tak nadaje jej nazwę.",
+   "wer": 0.0,
+   "heard": "łagodny kształt góry przypomina mu krakowski kopiec kościuszki i tak nadaje jej nazwę",
+   "takes": 1,
+   "seconds": 5.01
+  },
+  {
+   "text": "Kilka lat później ten sam człowiek ratuje od głodu tysiące irlandzkich dzieci.",
+   "wer": 0.083,
+   "heard": "kilka lat później ten sam człowiek ratuje od głodu tysiące irlandzkiej dzieci",
+   "takes": 1,
+   "seconds": 4.21
+  },
+  {
+   "text": "Jak to się stało? Cała historia jest w filmie pod tym Shortem.",
+   "wer": 0.083,
+   "heard": "jak to się stało cała historia jest filmie pod tym shortem",
+   "takes": 1,
+   "seconds": 3.32
+  }
+ ],
+ "flagged": [
+  {
+   "text": "W tysiąc osiemset czterdziestym roku na szczyt wchodzi Paweł Edmund Strzelecki, samouk z Wielkopolski.",
+   "wer": 0.357,
+   "heard": "w 1840 roku na szczyt wchodzi paweł edmunds strzelecki samób z wielkopolski",
+   "takes": 3,
+   "seconds": 5.67
+  }
+ ],
+ "mean_wer": 0.087
+}
