@@ -161,7 +161,7 @@ jobs:
             out/qa.json
             out/review/
             out/shorts/
-          retention-days: 30
+          retention-days: 3
       - uses: actions/upload-artifact@v4
         with:
           name: yt-${{ steps.name.outputs.n }}-preview
@@ -170,7 +170,7 @@ jobs:
             out/review/
             out/qa.json
             out/sample.mp3
-          retention-days: 30
+          retention-days: 3
       - name: Publish to yt-out branch (for review and Studio upload)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
